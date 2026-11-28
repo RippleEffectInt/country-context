@@ -1,7 +1,7 @@
 window.PUBLIC_COUNTRY_DATA = {
-  "generatedAt": "2026-11-27T15:08:49.275Z",
+  "generatedAt": "2026-11-28T14:14:24.568Z",
   "previous": {
-    "generatedAt": "2026-11-26T15:20:54.369Z",
+    "generatedAt": "2026-11-27T15:08:49.275Z",
     "global": {
       "enso": {
         "latest": {
@@ -505,55 +505,55 @@ window.PUBLIC_COUNTRY_DATA = {
   "sources": {
     "World Bank": {
       "status": "ok",
-      "updatedAt": "2026-11-27T15:08:50.128Z"
+      "updatedAt": "2026-11-28T14:14:25.878Z"
     },
     "UNHCR": {
       "status": "ok",
-      "updatedAt": "2026-11-27T15:08:51.043Z"
+      "updatedAt": "2026-11-28T14:14:27.055Z"
     },
     "NOAA Niño 3.4": {
       "status": "ok",
-      "updatedAt": "2026-11-27T15:09:32.139Z",
+      "updatedAt": "2026-11-28T14:15:53.848Z",
       "note": "Monthly Niño 3.4 sea-surface-temperature anomaly (not absolute SST)"
     },
     "GDACS": {
       "status": "ok",
-      "updatedAt": "2026-11-27T15:10:05.017Z",
+      "updatedAt": "2026-11-28T14:19:32.795Z",
       "note": "Current disaster alerts matched using GDACS country/ISO fields"
     },
     "HDX HAPI · INFORM": {
       "status": "ok",
-      "updatedAt": "2026-11-27T15:08:55.837Z"
+      "updatedAt": "2026-11-28T14:15:27.898Z"
     },
     "HDX HAPI · CHIRPS": {
       "status": "ok",
-      "updatedAt": "2026-11-27T15:08:56.275Z"
+      "updatedAt": "2026-11-28T14:15:28.694Z"
     },
     "HDX HAPI · IPC": {
       "status": "ok",
-      "updatedAt": "2026-11-27T15:09:05.929Z"
+      "updatedAt": "2026-11-28T14:15:35.588Z"
     },
     "HDX HAPI · IDPs": {
       "status": "ok",
-      "updatedAt": "2026-11-27T15:09:09.109Z"
+      "updatedAt": "2026-11-28T14:15:38.431Z"
     },
     "HDX HAPI · ACLED aggregate": {
       "status": "ok",
-      "updatedAt": "2026-11-27T15:09:30.048Z"
+      "updatedAt": "2026-11-28T14:15:51.363Z"
     },
     "HDX HAPI · OCHA FTS": {
       "status": "ok",
-      "updatedAt": "2026-11-27T15:09:31.767Z"
+      "updatedAt": "2026-11-28T14:15:53.489Z"
     },
     "HDX HAPI · subnational": {
       "status": "stale",
       "updatedAt": "2026-09-05T16:58:58.389Z",
-      "lastAttempt": "2026-11-27T15:09:31.779Z",
+      "lastAttempt": "2026-11-28T14:15:53.564Z",
       "error": "404 Not Found"
     },
     "WFP CHIRPS via HDX": {
       "status": "ok",
-      "updatedAt": "2026-11-27T15:10:03.282Z",
+      "updatedAt": "2026-11-28T14:16:28.604Z",
       "note": "WFP pre-computed CHIRPS 1-month rainfall anomaly (r1q) downloaded directly from HDX.",
       "datasetUrl": "https://data.humdata.org/dataset/zmb-rainfall-subnational"
     }
@@ -628,7 +628,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Dadaab",
+            "name": "Kalobeyei",
             "phase3Plus": 6644772
           },
           {
@@ -1017,7 +1017,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Crête congo Nil",
+            "name": "Dépressions de l’est",
             "phase3Plus": 3040874
           },
           {
