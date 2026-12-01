@@ -1,7 +1,7 @@
 window.PUBLIC_COUNTRY_DATA = {
-  "generatedAt": "2026-11-30T16:58:18.314Z",
+  "generatedAt": "2026-12-01T23:55:26.693Z",
   "previous": {
-    "generatedAt": "2026-11-29T14:17:54.912Z",
+    "generatedAt": "2026-11-30T16:58:18.314Z",
     "global": {
       "enso": {
         "latest": {
@@ -444,24 +444,24 @@ window.PUBLIC_COUNTRY_DATA = {
           {
             "type": "WF",
             "eventId": 1034134,
-            "episodeId": 1,
+            "episodeId": 4,
             "name": "Forest fires in Ethiopia, South Sudan",
             "alertLevel": "Green",
             "date": "2026-11-25T00:00:00",
-            "toDate": "2026-11-28T00:00:00",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034134&episodeid=1&eventtype=WF",
+            "toDate": "2026-11-30T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034134&episodeid=4&eventtype=WF",
             "country": "Ethiopia, South Sudan",
             "iso3": "ETH"
           },
           {
             "type": "WF",
             "eventId": 1034135,
-            "episodeId": 2,
+            "episodeId": 5,
             "name": "Forest fires in Ethiopia, South Sudan",
             "alertLevel": "Green",
             "date": "2026-11-24T00:00:00",
-            "toDate": "2026-11-29T00:00:00",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=2&eventtype=WF",
+            "toDate": "2026-11-30T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=5&eventtype=WF",
             "country": "Ethiopia, South Sudan",
             "iso3": "ETH"
           }
@@ -530,55 +530,55 @@ window.PUBLIC_COUNTRY_DATA = {
   "sources": {
     "World Bank": {
       "status": "ok",
-      "updatedAt": "2026-11-30T17:00:20.223Z"
+      "updatedAt": "2026-12-01T23:56:34.387Z"
     },
     "UNHCR": {
       "status": "ok",
-      "updatedAt": "2026-11-30T17:00:21.427Z"
+      "updatedAt": "2026-12-01T23:56:35.474Z"
     },
     "NOAA Niño 3.4": {
       "status": "ok",
-      "updatedAt": "2026-11-30T17:00:52.642Z",
+      "updatedAt": "2026-12-01T23:56:59.021Z",
       "note": "Monthly Niño 3.4 sea-surface-temperature anomaly (not absolute SST)"
     },
     "GDACS": {
       "status": "ok",
-      "updatedAt": "2026-11-30T17:01:42.292Z",
+      "updatedAt": "2026-12-01T23:57:26.987Z",
       "note": "Current disaster alerts matched using GDACS country/ISO fields"
     },
     "HDX HAPI · INFORM": {
       "status": "ok",
-      "updatedAt": "2026-11-30T17:00:29.665Z"
+      "updatedAt": "2026-12-01T23:56:39.282Z"
     },
     "HDX HAPI · CHIRPS": {
       "status": "ok",
-      "updatedAt": "2026-11-30T17:00:30.296Z"
+      "updatedAt": "2026-12-01T23:56:39.783Z"
     },
     "HDX HAPI · IPC": {
       "status": "ok",
-      "updatedAt": "2026-11-30T17:00:35.293Z"
+      "updatedAt": "2026-12-01T23:56:44.525Z"
     },
     "HDX HAPI · IDPs": {
       "status": "ok",
-      "updatedAt": "2026-11-30T17:00:38.234Z"
+      "updatedAt": "2026-12-01T23:56:46.919Z"
     },
     "HDX HAPI · ACLED aggregate": {
       "status": "ok",
-      "updatedAt": "2026-11-30T17:00:50.001Z"
+      "updatedAt": "2026-12-01T23:56:56.930Z"
     },
     "HDX HAPI · OCHA FTS": {
       "status": "ok",
-      "updatedAt": "2026-11-30T17:00:52.279Z"
+      "updatedAt": "2026-12-01T23:56:58.766Z"
     },
     "HDX HAPI · subnational": {
       "status": "stale",
       "updatedAt": "2026-09-05T16:58:58.389Z",
-      "lastAttempt": "2026-11-30T17:00:52.367Z",
+      "lastAttempt": "2026-12-01T23:56:58.803Z",
       "error": "404 Not Found"
     },
     "WFP CHIRPS via HDX": {
       "status": "ok",
-      "updatedAt": "2026-11-30T17:01:40.982Z",
+      "updatedAt": "2026-12-01T23:57:26.317Z",
       "note": "WFP pre-computed CHIRPS 1-month rainfall anomaly (r1q) downloaded directly from HDX.",
       "datasetUrl": "https://data.humdata.org/dataset/zmb-rainfall-subnational"
     }
@@ -653,7 +653,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Kalobeyei",
+            "name": "Arid and Semi-Arid Lands (ASALs)",
             "phase3Plus": 6644772
           },
           {
@@ -1171,24 +1171,24 @@ window.PUBLIC_COUNTRY_DATA = {
         {
           "type": "WF",
           "eventId": 1034134,
-          "episodeId": 4,
+          "episodeId": 6,
           "name": "Forest fires in Ethiopia, South Sudan",
           "alertLevel": "Green",
           "date": "2026-11-25T00:00:00",
-          "toDate": "2026-11-30T00:00:00",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034134&episodeid=4&eventtype=WF",
+          "toDate": "2026-12-01T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034134&episodeid=6&eventtype=WF",
           "country": "Ethiopia, South Sudan",
           "iso3": "ETH"
         },
         {
           "type": "WF",
           "eventId": 1034135,
-          "episodeId": 5,
+          "episodeId": 7,
           "name": "Forest fires in Ethiopia, South Sudan",
           "alertLevel": "Green",
           "date": "2026-11-24T00:00:00",
-          "toDate": "2026-11-30T00:00:00",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=5&eventtype=WF",
+          "toDate": "2026-12-01T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=7&eventtype=WF",
           "country": "Ethiopia, South Sudan",
           "iso3": "ETH"
         }

@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-11-30T17:02:00.093Z",
+  "generatedAt": "2026-12-01T23:57:41.183Z",
   "sources": {
     "ICPAC weekly forecast": {
       "status": "ok",
-      "period": "10- 17 November 2026",
+      "period": "01 - 08 December 2026",
       "url": "https://www.icpac.net/weekly-forecast/",
-      "updatedAt": "2026-11-30T17:01:43.504Z"
+      "updatedAt": "2026-12-01T23:57:27.593Z"
     },
     "ICPAC seasonal forecast": {
       "status": "ok",
       "period": "Latest seasonal forecast",
       "url": "https://www.icpac.net/seasonal-forecast/",
-      "updatedAt": "2026-11-30T17:01:45.573Z"
+      "updatedAt": "2026-12-01T23:57:29.703Z"
     },
     "East Africa Drought Watch": {
       "status": "stale",
       "period": "11 August 2026",
       "url": "https://droughtwatch.icpac.net/report-v2/",
-      "updatedAt": "2026-11-30T17:01:46.376Z",
+      "updatedAt": "2026-12-01T23:57:29.969Z",
       "error": "Drought Watch page loaded but CDI percentages were not parseable"
     },
     "SADC / SARCOF-33": {
       "status": "ok",
       "period": "August 27, 2026",
       "url": "https://www.sadc.int/latest-news/sadc-outlook-favours-drier-conditions-across-much-southern-africa-during-202627-rainy",
-      "updatedAt": "2026-11-30T17:01:47.625Z",
+      "updatedAt": "2026-12-01T23:57:31.072Z",
       "error": "fetch failed"
     },
     "NOAA GFS spatial forecast": {
       "status": "stale",
       "url": "https://open-meteo.com/en/docs/gfs-api",
       "period": "2026-11-24 to 2026-11-30",
-      "updatedAt": "2026-11-30T17:02:00.093Z",
+      "updatedAt": "2026-12-01T23:57:41.183Z",
       "error": "Updated 0/6 countries"
     },
     "ECMWF EC46 subseasonal outlook": {
       "status": "stale",
       "url": "https://open-meteo.com/en/docs/seasonal-forecast-api",
       "period": "2026-12-07 to 2026-12-27",
-      "updatedAt": "2026-11-30T17:02:00.093Z",
+      "updatedAt": "2026-12-01T23:57:41.183Z",
       "error": "Updated 0/6 countries"
     },
     "Country boundary geometry": {
       "status": "ok",
       "url": "https://geoportal.icpac.net/layers/data0:geonode:afr_g2014_2013_0",
       "period": "current",
-      "updatedAt": "2026-11-30T17:02:00.092Z"
+      "updatedAt": "2026-12-01T23:57:41.182Z"
     }
   },
   "countries": {
     "KEN": {
       "weekly": {
-        "period": "10- 17 November 2026",
-        "rainfall": "Western region of Kenya — more than usual rainfall expected. Eastern Kenya — less than usual rainfall expected.",
+        "period": "01 - 08 December 2026",
+        "rainfall": "Central to north-eastern and north-western Kenya — more than usual rainfall expected. North-eastern to coastal regions of Kenya — less than usual rainfall expected expected.",
         "rainfallScope": "country-or-subnational",
         "temperature": "Warmer than usual temperatures expected over most parts of the GHA.",
         "temperatureScope": "regional",
         "heavyRain": "No specific exceptional-rainfall signal is highlighted for Kenya in the latest ICPAC bulletin.",
         "heavyRainScope": "none",
-        "heatStress": "Some parts of Eastern Kenya — elevated heat stress within the ‘extreme caution’ category expected.",
+        "heatStress": "Coastal and north-western Kenya — elevated heat stress within the ‘extreme caution’ category expected.",
         "heatStressScope": "country-or-subnational",
-        "flood": "Central to southern parts of Kenya — flooding incidences expected.",
+        "flood": "Flooding incidences are expected in large parts of Tanzania, central Rwanda, eastern Burundi, south-eastern, South Sudan, northern parts of Somalia, central and north-eastern parts of Kenya.",
         "floodScope": "country-or-subnational",
         "url": "https://www.icpac.net/weekly-forecast/"
       },
@@ -128,8 +128,8 @@
     },
     "UGA": {
       "weekly": {
-        "period": "10- 17 November 2026",
-        "rainfall": "Central to northern and south-eastern parts of Uganda — more than usual rainfall expected. South-eastern parts of Uganda — less than usual rainfall expected.",
+        "period": "01 - 08 December 2026",
+        "rainfall": "Most parts of Uganda — more than usual rainfall expected.",
         "rainfallScope": "country-or-subnational",
         "temperature": "Warmer than usual temperatures expected over most parts of the GHA.",
         "temperatureScope": "regional",
@@ -137,8 +137,8 @@
         "heavyRainScope": "none",
         "heatStress": "No specific severe heat-stress signal is highlighted for Uganda in the latest ICPAC bulletin.",
         "heatStressScope": "none",
-        "flood": "Central to north-western and south-western Uganda — flooding incidences expected.",
-        "floodScope": "country-or-subnational",
+        "flood": "No specific flood update is listed for Uganda in the latest ICPAC bulletin. This does not mean there is no local flood risk.",
+        "floodScope": "none",
         "url": "https://www.icpac.net/weekly-forecast/"
       },
       "seasonal": {
@@ -205,16 +205,16 @@
     },
     "RWA": {
       "weekly": {
-        "period": "10- 17 November 2026",
+        "period": "01 - 08 December 2026",
         "rainfall": "Rwanda — more than usual rainfall expected.",
         "rainfallScope": "country-or-subnational",
         "temperature": "Warmer than usual temperatures expected over most parts of the GHA.",
         "temperatureScope": "regional",
-        "heavyRain": "Isolated areas in southern Rwanda — heavy rainfall (more than 200 mm) expected.",
-        "heavyRainScope": "country-or-subnational",
+        "heavyRain": "No specific exceptional-rainfall signal is highlighted for Rwanda in the latest ICPAC bulletin.",
+        "heavyRainScope": "none",
         "heatStress": "No specific severe heat-stress signal is highlighted for Rwanda in the latest ICPAC bulletin.",
         "heatStressScope": "none",
-        "flood": "Most parts of Rwanda — flooding incidences expected.",
+        "flood": "Flooding incidences are expected in large parts of Tanzania, central Rwanda, eastern Burundi, south-eastern, South Sudan, northern parts of Somalia, central and north-eastern parts of Kenya.",
         "floodScope": "country-or-subnational",
         "url": "https://www.icpac.net/weekly-forecast/"
       },
@@ -282,16 +282,16 @@
     },
     "BDI": {
       "weekly": {
-        "period": "10- 17 November 2026",
+        "period": "01 - 08 December 2026",
         "rainfall": "Burundi — more than usual rainfall expected.",
         "rainfallScope": "country-or-subnational",
         "temperature": "Warmer than usual temperatures expected over most parts of the GHA.",
         "temperatureScope": "regional",
-        "heavyRain": "Isolated areas in central Burundi — heavy rainfall (more than 200 mm) expected.",
-        "heavyRainScope": "country-or-subnational",
+        "heavyRain": "No specific exceptional-rainfall signal is highlighted for Burundi in the latest ICPAC bulletin.",
+        "heavyRainScope": "none",
         "heatStress": "No specific severe heat-stress signal is highlighted for Burundi in the latest ICPAC bulletin.",
         "heatStressScope": "none",
-        "flood": "Burundi — flooding incidences expected.",
+        "flood": "Flooding incidences are expected in large parts of Tanzania, central Rwanda, eastern Burundi, south-eastern, South Sudan, northern parts of Somalia, central and north-eastern parts of Kenya.",
         "floodScope": "country-or-subnational",
         "url": "https://www.icpac.net/weekly-forecast/"
       },
@@ -359,17 +359,17 @@
     },
     "ETH": {
       "weekly": {
-        "period": "10- 17 November 2026",
-        "rainfall": "South-eastern Ethiopia — more than usual rainfall expected.",
+        "period": "01 - 08 December 2026",
+        "rainfall": "Western to southern parts of Ethiopia — more than usual rainfall expected. Few areas in south-eastern Ethiopia — more than usual rainfall expected.",
         "rainfallScope": "country-or-subnational",
         "temperature": "Warmer than usual temperatures expected over most parts of the GHA.",
         "temperatureScope": "regional",
         "heavyRain": "No specific exceptional-rainfall signal is highlighted for Ethiopia in the latest ICPAC bulletin.",
         "heavyRainScope": "none",
-        "heatStress": "Some parts of northeastern Ethiopia — elevated heat stress within the ‘extreme caution’ category expected.",
+        "heatStress": "A few places in north-eastern parts of Ethiopia — elevated heat stress within the ‘extreme caution’ category expected.",
         "heatStressScope": "country-or-subnational",
-        "flood": "Some parts of south-eastern Ethiopia — flooding incidences expected.",
-        "floodScope": "country-or-subnational",
+        "flood": "No specific flood update is listed for Ethiopia in the latest ICPAC bulletin. This does not mean there is no local flood risk.",
+        "floodScope": "none",
         "url": "https://www.icpac.net/weekly-forecast/"
       },
       "seasonal": {
