@@ -1,27 +1,22 @@
 {
-  "generatedAt": "2026-12-04T05:58:57.099Z",
+  "generatedAt": "2026-12-05T14:24:53.616Z",
   "previous": {
-    "generatedAt": "2026-12-03T05:04:52.118Z",
+    "generatedAt": "2026-12-04T05:58:57.099Z",
     "global": {
       "enso": {
         "latest": {
           "year": 2026,
-          "month": 10,
-          "value": 2.72
+          "month": 11,
+          "value": 2.89
         },
         "previous": {
           "year": 2026,
-          "month": 9,
-          "value": 2.54
+          "month": 10,
+          "value": 2.72
         },
         "signal": "Warm / El Niño signal",
         "trend": "Strengthening",
         "series": [
-          {
-            "year": 2023,
-            "month": 11,
-            "value": 2.09
-          },
           {
             "year": 2023,
             "month": 12,
@@ -196,6 +191,11 @@
             "year": 2026,
             "month": 10,
             "value": 2.72
+          },
+          {
+            "year": 2026,
+            "month": 11,
+            "value": 2.89
           }
         ],
         "metric": "Niño 3.4 SST anomaly",
@@ -207,9 +207,9 @@
     "countries": {
       "KEN": {
         "rainfall": {
-          "anomalyPct": 111.04755657159802,
+          "anomalyPct": 90.36081997460643,
           "referencePeriodStart": null,
-          "referencePeriodEnd": "2026-11-11",
+          "referencePeriodEnd": "2026-11-21",
           "aggregationPeriod": "one_month",
           "adminUnits": 8,
           "source": "WFP CHIRPS via HDX"
@@ -257,9 +257,9 @@
       },
       "UGA": {
         "rainfall": {
-          "anomalyPct": 94.31965087419887,
+          "anomalyPct": 71.54844893918619,
           "referencePeriodStart": null,
-          "referencePeriodEnd": "2026-11-11",
+          "referencePeriodEnd": "2026-11-21",
           "aggregationPeriod": "one_month",
           "adminUnits": 4,
           "source": "WFP CHIRPS via HDX"
@@ -307,9 +307,9 @@
       },
       "RWA": {
         "rainfall": {
-          "anomalyPct": 94.74249763324873,
+          "anomalyPct": 117.52306653553299,
           "referencePeriodStart": null,
-          "referencePeriodEnd": "2026-11-11",
+          "referencePeriodEnd": "2026-11-21",
           "aggregationPeriod": "one_month",
           "adminUnits": 5,
           "source": "WFP CHIRPS via HDX"
@@ -348,9 +348,9 @@
       },
       "BDI": {
         "rainfall": {
-          "anomalyPct": 115.9500252823383,
+          "anomalyPct": 139.51093544278606,
           "referencePeriodStart": null,
-          "referencePeriodEnd": "2026-11-11",
+          "referencePeriodEnd": "2026-11-21",
           "aggregationPeriod": "one_month",
           "adminUnits": 18,
           "source": "WFP CHIRPS via HDX"
@@ -394,9 +394,9 @@
       },
       "ETH": {
         "rainfall": {
-          "anomalyPct": 94.76978484684587,
+          "anomalyPct": 88.51274934394647,
           "referencePeriodStart": null,
-          "referencePeriodEnd": "2026-11-11",
+          "referencePeriodEnd": "2026-11-21",
           "aggregationPeriod": "one_month",
           "adminUnits": 11,
           "source": "WFP CHIRPS via HDX"
@@ -444,24 +444,24 @@
           {
             "type": "WF",
             "eventId": 1034134,
-            "episodeId": 7,
+            "episodeId": 8,
             "name": "Forest fires in Ethiopia, South Sudan",
             "alertLevel": "Green",
             "date": "2026-11-25T00:00:00",
-            "toDate": "2026-12-02T00:00:00",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034134&episodeid=7&eventtype=WF",
+            "toDate": "2026-12-03T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034134&episodeid=8&eventtype=WF",
             "country": "Ethiopia, South Sudan",
             "iso3": "ETH"
           },
           {
             "type": "WF",
             "eventId": 1034135,
-            "episodeId": 9,
+            "episodeId": 10,
             "name": "Forest fires in Ethiopia, South Sudan",
             "alertLevel": "Green",
             "date": "2026-11-24T00:00:00",
-            "toDate": "2026-12-02T00:00:00",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=9&eventtype=WF",
+            "toDate": "2026-12-03T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=10&eventtype=WF",
             "country": "Ethiopia, South Sudan",
             "iso3": "ETH"
           }
@@ -469,9 +469,9 @@
       },
       "ZMB": {
         "rainfall": {
-          "anomalyPct": 95.62082756094796,
+          "anomalyPct": 94.89272804699209,
           "referencePeriodStart": null,
-          "referencePeriodEnd": "2026-11-11",
+          "referencePeriodEnd": "2026-11-21",
           "aggregationPeriod": "one_month",
           "adminUnits": 10,
           "source": "WFP CHIRPS via HDX"
@@ -523,62 +523,62 @@
     {
       "scope": "Global",
       "metric": "ENSO",
-      "text": "Niño 3.4 rose 26.81°C to 29.53°C.",
+      "text": "Niño 3.4 rose 26.64°C to 29.53°C.",
       "severity": "medium"
     }
   ],
   "sources": {
     "World Bank": {
       "status": "ok",
-      "updatedAt": "2026-12-04T05:59:20.688Z"
+      "updatedAt": "2026-12-05T14:24:54.979Z"
     },
     "UNHCR": {
       "status": "ok",
-      "updatedAt": "2026-12-04T05:59:21.960Z"
+      "updatedAt": "2026-12-05T14:24:56.086Z"
     },
     "NOAA Niño 3.4": {
       "status": "ok",
-      "updatedAt": "2026-12-04T05:59:36.999Z",
+      "updatedAt": "2026-12-05T14:25:13.222Z",
       "note": "Monthly Niño 3.4 sea-surface-temperature anomaly (not absolute SST)"
     },
     "GDACS": {
       "status": "ok",
-      "updatedAt": "2026-12-04T06:00:35.423Z",
+      "updatedAt": "2026-12-05T14:25:45.358Z",
       "note": "Current disaster alerts matched using GDACS country/ISO fields"
     },
     "HDX HAPI · INFORM": {
       "status": "ok",
-      "updatedAt": "2026-12-04T05:59:25.000Z"
+      "updatedAt": "2026-12-05T14:24:59.528Z"
     },
     "HDX HAPI · CHIRPS": {
       "status": "ok",
-      "updatedAt": "2026-12-04T05:59:25.093Z"
+      "updatedAt": "2026-12-05T14:24:59.974Z"
     },
     "HDX HAPI · IPC": {
       "status": "ok",
-      "updatedAt": "2026-12-04T05:59:27.807Z"
+      "updatedAt": "2026-12-05T14:25:02.589Z"
     },
     "HDX HAPI · IDPs": {
       "status": "ok",
-      "updatedAt": "2026-12-04T05:59:28.898Z"
+      "updatedAt": "2026-12-05T14:25:04.119Z"
     },
     "HDX HAPI · ACLED aggregate": {
       "status": "ok",
-      "updatedAt": "2026-12-04T05:59:35.599Z"
+      "updatedAt": "2026-12-05T14:25:11.467Z"
     },
     "HDX HAPI · OCHA FTS": {
       "status": "ok",
-      "updatedAt": "2026-12-04T05:59:36.635Z"
+      "updatedAt": "2026-12-05T14:25:12.900Z"
     },
     "HDX HAPI · subnational": {
       "status": "stale",
       "updatedAt": "2026-09-05T16:58:58.389Z",
-      "lastAttempt": "2026-12-04T05:59:36.645Z",
+      "lastAttempt": "2026-12-05T14:25:12.969Z",
       "error": "406 Not Acceptable"
     },
     "WFP CHIRPS via HDX": {
       "status": "ok",
-      "updatedAt": "2026-12-04T06:00:03.452Z",
+      "updatedAt": "2026-12-05T14:25:43.745Z",
       "note": "WFP pre-computed CHIRPS 1-month rainfall anomaly (r1q) downloaded directly from HDX.",
       "datasetUrl": "https://data.humdata.org/dataset/zmb-rainfall-subnational"
     }
@@ -1170,25 +1170,13 @@
       "gdacs": [
         {
           "type": "WF",
-          "eventId": 1034134,
-          "episodeId": 8,
-          "name": "Forest fires in Ethiopia, South Sudan",
-          "alertLevel": "Green",
-          "date": "2026-11-25T00:00:00",
-          "toDate": "2026-12-03T00:00:00",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034134&episodeid=8&eventtype=WF",
-          "country": "Ethiopia, South Sudan",
-          "iso3": "ETH"
-        },
-        {
-          "type": "WF",
           "eventId": 1034135,
-          "episodeId": 10,
+          "episodeId": 12,
           "name": "Forest fires in Ethiopia, South Sudan",
           "alertLevel": "Green",
           "date": "2026-11-24T00:00:00",
-          "toDate": "2026-12-03T00:00:00",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=10&eventtype=WF",
+          "toDate": "2026-12-04T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=12&eventtype=WF",
           "country": "Ethiopia, South Sudan",
           "iso3": "ETH"
         }
