@@ -1,7 +1,7 @@
 window.PUBLIC_COUNTRY_DATA = {
-  "generatedAt": "2026-12-06T14:27:12.643Z",
+  "generatedAt": "2026-12-07T17:03:47.777Z",
   "previous": {
-    "generatedAt": "2026-12-05T14:24:53.616Z",
+    "generatedAt": "2026-12-06T14:27:12.643Z",
     "global": {
       "enso": {
         "latest": {
@@ -444,12 +444,12 @@ window.PUBLIC_COUNTRY_DATA = {
           {
             "type": "WF",
             "eventId": 1034135,
-            "episodeId": 12,
+            "episodeId": 14,
             "name": "Forest fires in Ethiopia, South Sudan",
             "alertLevel": "Green",
             "date": "2026-11-24T00:00:00",
-            "toDate": "2026-12-04T00:00:00",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=12&eventtype=WF",
+            "toDate": "2026-12-05T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=14&eventtype=WF",
             "country": "Ethiopia, South Sudan",
             "iso3": "ETH"
           }
@@ -518,55 +518,57 @@ window.PUBLIC_COUNTRY_DATA = {
   "sources": {
     "World Bank": {
       "status": "ok",
-      "updatedAt": "2026-12-06T14:29:06.734Z"
+      "updatedAt": "2026-12-07T17:04:09.854Z"
     },
     "UNHCR": {
       "status": "ok",
-      "updatedAt": "2026-12-06T14:29:07.821Z"
+      "updatedAt": "2026-12-07T17:04:11.031Z"
     },
     "NOAA Niño 3.4": {
       "status": "ok",
-      "updatedAt": "2026-12-06T14:29:23.693Z",
+      "updatedAt": "2026-12-07T17:07:23.033Z",
       "note": "Monthly Niño 3.4 sea-surface-temperature anomaly (not absolute SST)"
     },
     "GDACS": {
-      "status": "ok",
+      "status": "stale",
       "updatedAt": "2026-12-06T14:29:53.595Z",
-      "note": "Current disaster alerts matched using GDACS country/ISO fields"
+      "note": "GDACS refresh failed; last-good disaster alerts retained",
+      "lastAttempt": "2026-12-07T17:14:24.071Z",
+      "error": "GDACS 400 Bad Request"
     },
     "HDX HAPI · INFORM": {
       "status": "ok",
-      "updatedAt": "2026-12-06T14:29:10.914Z"
+      "updatedAt": "2026-12-07T17:07:10.859Z"
     },
     "HDX HAPI · CHIRPS": {
       "status": "ok",
-      "updatedAt": "2026-12-06T14:29:11.156Z"
+      "updatedAt": "2026-12-07T17:07:10.930Z"
     },
     "HDX HAPI · IPC": {
       "status": "ok",
-      "updatedAt": "2026-12-06T14:29:13.642Z"
+      "updatedAt": "2026-12-07T17:07:14.230Z"
     },
     "HDX HAPI · IDPs": {
       "status": "ok",
-      "updatedAt": "2026-12-06T14:29:14.994Z"
+      "updatedAt": "2026-12-07T17:07:15.550Z"
     },
     "HDX HAPI · ACLED aggregate": {
       "status": "ok",
-      "updatedAt": "2026-12-06T14:29:22.199Z"
+      "updatedAt": "2026-12-07T17:07:21.837Z"
     },
     "HDX HAPI · OCHA FTS": {
       "status": "ok",
-      "updatedAt": "2026-12-06T14:29:23.406Z"
+      "updatedAt": "2026-12-07T17:07:22.755Z"
     },
     "HDX HAPI · subnational": {
       "status": "stale",
       "updatedAt": "2026-09-05T16:58:58.389Z",
-      "lastAttempt": "2026-12-06T14:29:23.437Z",
+      "lastAttempt": "2026-12-07T17:07:22.763Z",
       "error": "406 Not Acceptable"
     },
     "WFP CHIRPS via HDX": {
       "status": "ok",
-      "updatedAt": "2026-12-06T14:29:51.975Z",
+      "updatedAt": "2026-12-07T17:07:48.283Z",
       "note": "WFP pre-computed CHIRPS 1-month rainfall anomaly (r1q) downloaded directly from HDX.",
       "datasetUrl": "https://data.humdata.org/dataset/zmb-rainfall-subnational"
     }
