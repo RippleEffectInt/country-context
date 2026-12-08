@@ -1,7 +1,7 @@
 window.PUBLIC_COUNTRY_DATA = {
-  "generatedAt": "2026-12-07T17:03:47.777Z",
+  "generatedAt": "2026-12-08T16:46:01.105Z",
   "previous": {
-    "generatedAt": "2026-12-06T14:27:12.643Z",
+    "generatedAt": "2026-12-07T17:03:47.777Z",
     "global": {
       "enso": {
         "latest": {
@@ -518,57 +518,55 @@ window.PUBLIC_COUNTRY_DATA = {
   "sources": {
     "World Bank": {
       "status": "ok",
-      "updatedAt": "2026-12-07T17:04:09.854Z"
+      "updatedAt": "2026-12-08T16:46:01.854Z"
     },
     "UNHCR": {
       "status": "ok",
-      "updatedAt": "2026-12-07T17:04:11.031Z"
+      "updatedAt": "2026-12-08T16:46:02.911Z"
     },
     "NOAA Niño 3.4": {
       "status": "ok",
-      "updatedAt": "2026-12-07T17:07:23.033Z",
+      "updatedAt": "2026-12-08T16:46:27.481Z",
       "note": "Monthly Niño 3.4 sea-surface-temperature anomaly (not absolute SST)"
     },
     "GDACS": {
-      "status": "stale",
-      "updatedAt": "2026-12-06T14:29:53.595Z",
-      "note": "GDACS refresh failed; last-good disaster alerts retained",
-      "lastAttempt": "2026-12-07T17:14:24.071Z",
-      "error": "GDACS 400 Bad Request"
+      "status": "ok",
+      "updatedAt": "2026-12-08T16:47:01.403Z",
+      "note": "Current disaster alerts matched using GDACS country/ISO fields"
     },
     "HDX HAPI · INFORM": {
       "status": "ok",
-      "updatedAt": "2026-12-07T17:07:10.859Z"
+      "updatedAt": "2026-12-08T16:46:07.398Z"
     },
     "HDX HAPI · CHIRPS": {
       "status": "ok",
-      "updatedAt": "2026-12-07T17:07:10.930Z"
+      "updatedAt": "2026-12-08T16:46:07.866Z"
     },
     "HDX HAPI · IPC": {
       "status": "ok",
-      "updatedAt": "2026-12-07T17:07:14.230Z"
+      "updatedAt": "2026-12-08T16:46:12.057Z"
     },
     "HDX HAPI · IDPs": {
       "status": "ok",
-      "updatedAt": "2026-12-07T17:07:15.550Z"
+      "updatedAt": "2026-12-08T16:46:14.678Z"
     },
     "HDX HAPI · ACLED aggregate": {
       "status": "ok",
-      "updatedAt": "2026-12-07T17:07:21.837Z"
+      "updatedAt": "2026-12-08T16:46:24.859Z"
     },
     "HDX HAPI · OCHA FTS": {
       "status": "ok",
-      "updatedAt": "2026-12-07T17:07:22.755Z"
+      "updatedAt": "2026-12-08T16:46:27.246Z"
     },
     "HDX HAPI · subnational": {
       "status": "stale",
       "updatedAt": "2026-09-05T16:58:58.389Z",
-      "lastAttempt": "2026-12-07T17:07:22.763Z",
-      "error": "406 Not Acceptable"
+      "lastAttempt": "2026-12-08T16:46:27.279Z",
+      "error": "404 Not Found"
     },
     "WFP CHIRPS via HDX": {
       "status": "ok",
-      "updatedAt": "2026-12-07T17:07:48.283Z",
+      "updatedAt": "2026-12-08T16:46:57.614Z",
       "note": "WFP pre-computed CHIRPS 1-month rainfall anomaly (r1q) downloaded directly from HDX.",
       "datasetUrl": "https://data.humdata.org/dataset/zmb-rainfall-subnational"
     }
@@ -1032,7 +1030,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Dépressions de l’est",
+            "name": "Crête congo Nil",
             "phase3Plus": 3040874
           },
           {
@@ -1157,20 +1155,7 @@ window.PUBLIC_COUNTRY_DATA = {
         "refugees": 1014654,
         "asylumSeekers": 110877
       },
-      "gdacs": [
-        {
-          "type": "WF",
-          "eventId": 1034135,
-          "episodeId": 14,
-          "name": "Forest fires in Ethiopia, South Sudan",
-          "alertLevel": "Green",
-          "date": "2026-11-24T00:00:00",
-          "toDate": "2026-12-05T00:00:00",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=14&eventtype=WF",
-          "country": "Ethiopia, South Sudan",
-          "iso3": "ETH"
-        }
-      ],
+      "gdacs": [],
       "inform": {
         "overallRisk": 7.1,
         "riskClass": 5,
