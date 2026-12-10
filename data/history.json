@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedAt": "2026-09-05T19:40:00.000Z",
-  "generatedAt": "2026-12-09T19:11:11.113Z",
+  "generatedAt": "2026-12-10T20:59:39.393Z",
   "global": {
     "enso": [
       {
@@ -306,7 +306,7 @@
         },
         {
           "date": "2026-11",
-          "value": 401,
+          "value": 530,
           "source": "ACLED aggregate",
           "window": "latest 3 months"
         }
@@ -435,7 +435,7 @@
         },
         {
           "date": "2026-11",
-          "value": 107,
+          "value": 124,
           "source": "ACLED aggregate",
           "window": "latest 3 months"
         }
@@ -602,6 +602,11 @@
           "date": "2026-05-31",
           "value": 3531034,
           "source": "IPC"
+        },
+        {
+          "date": "2026-10-31",
+          "value": 3620998,
+          "source": "IPC"
         }
       ],
       "conflict": [
@@ -643,7 +648,7 @@
         },
         {
           "date": "2026-11",
-          "value": 3,
+          "value": 4,
           "source": "ACLED aggregate",
           "window": "latest 3 months"
         }
@@ -762,7 +767,7 @@
         },
         {
           "date": "2026-11",
-          "value": 209,
+          "value": 245,
           "source": "ACLED aggregate",
           "window": "latest 3 months"
         }
