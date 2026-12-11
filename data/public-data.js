@@ -1,7 +1,7 @@
 window.PUBLIC_COUNTRY_DATA = {
-  "generatedAt": "2026-12-10T20:55:14.438Z",
+  "generatedAt": "2026-12-11T21:59:45.169Z",
   "previous": {
-    "generatedAt": "2026-12-09T18:59:46.640Z",
+    "generatedAt": "2026-12-10T20:55:14.438Z",
     "global": {
       "enso": {
         "latest": {
@@ -235,9 +235,9 @@ window.PUBLIC_COUNTRY_DATA = {
           "level": 0
         },
         "conflict": {
-          "events3m": 401,
+          "events3m": 530,
           "previous3m": 529,
-          "changePct": -24.196597353497165,
+          "changePct": 0.1890359168241966,
           "periodStart": "2026-09",
           "periodEnd": "2026-11"
         },
@@ -253,7 +253,20 @@ window.PUBLIC_COUNTRY_DATA = {
           "refugees": 630939,
           "asylumSeekers": 226106
         },
-        "gdacs": []
+        "gdacs": [
+          {
+            "type": "DR",
+            "eventId": 1027450,
+            "episodeId": 15,
+            "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+            "alertLevel": "Orange",
+            "date": "2026-05-21T00:00:00",
+            "toDate": "2026-12-10T11:15:36",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=15&eventtype=DR",
+            "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+            "iso3": "BDI"
+          }
+        ]
       },
       "UGA": {
         "rainfall": {
@@ -285,9 +298,9 @@ window.PUBLIC_COUNTRY_DATA = {
           "level": 0
         },
         "conflict": {
-          "events3m": 107,
+          "events3m": 124,
           "previous3m": 118,
-          "changePct": -9.322033898305085,
+          "changePct": 5.084745762711865,
           "periodStart": "2026-09",
           "periodEnd": "2026-11"
         },
@@ -303,7 +316,20 @@ window.PUBLIC_COUNTRY_DATA = {
           "refugees": 1957555,
           "asylumSeekers": 74121
         },
-        "gdacs": []
+        "gdacs": [
+          {
+            "type": "DR",
+            "eventId": 1027450,
+            "episodeId": 15,
+            "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+            "alertLevel": "Orange",
+            "date": "2026-05-21T00:00:00",
+            "toDate": "2026-12-10T11:15:36",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=15&eventtype=DR",
+            "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+            "iso3": "BDI"
+          }
+        ]
       },
       "RWA": {
         "rainfall": {
@@ -344,7 +370,20 @@ window.PUBLIC_COUNTRY_DATA = {
           "refugees": 117457,
           "asylumSeekers": 15745
         },
-        "gdacs": []
+        "gdacs": [
+          {
+            "type": "DR",
+            "eventId": 1027450,
+            "episodeId": 15,
+            "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+            "alertLevel": "Orange",
+            "date": "2026-05-21T00:00:00",
+            "toDate": "2026-12-10T11:15:36",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=15&eventtype=DR",
+            "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+            "iso3": "BDI"
+          }
+        ]
       },
       "BDI": {
         "rainfall": {
@@ -365,16 +404,16 @@ window.PUBLIC_COUNTRY_DATA = {
           "referencePeriodEnd": "2025-12-31T23:59:59.999999"
         },
         "foodSecurity": {
-          "phase3Plus": 3531034,
-          "referencePeriodStart": "2026-04-01T00:00:00",
-          "referencePeriodEnd": "2026-05-31T23:59:59",
+          "phase3Plus": 3620998,
+          "referencePeriodStart": "2026-09-01T00:00:00",
+          "referencePeriodEnd": "2026-10-31T23:59:59",
           "level": 0
         },
         "idps": null,
         "conflict": {
-          "events3m": 3,
+          "events3m": 4,
           "previous3m": 5,
-          "changePct": -40,
+          "changePct": -20,
           "periodStart": "2026-09",
           "periodEnd": "2026-11"
         },
@@ -390,7 +429,20 @@ window.PUBLIC_COUNTRY_DATA = {
           "refugees": 157929,
           "asylumSeekers": 1458
         },
-        "gdacs": []
+        "gdacs": [
+          {
+            "type": "DR",
+            "eventId": 1027450,
+            "episodeId": 15,
+            "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+            "alertLevel": "Orange",
+            "date": "2026-05-21T00:00:00",
+            "toDate": "2026-12-10T11:15:36",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=15&eventtype=DR",
+            "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+            "iso3": "BDI"
+          }
+        ]
       },
       "ETH": {
         "rainfall": {
@@ -422,9 +474,9 @@ window.PUBLIC_COUNTRY_DATA = {
           "level": 0
         },
         "conflict": {
-          "events3m": 209,
+          "events3m": 245,
           "previous3m": 58,
-          "changePct": 260.3448275862069,
+          "changePct": 322.41379310344826,
           "periodStart": "2026-09",
           "periodEnd": "2026-11"
         },
@@ -440,7 +492,20 @@ window.PUBLIC_COUNTRY_DATA = {
           "refugees": 1014654,
           "asylumSeekers": 110877
         },
-        "gdacs": []
+        "gdacs": [
+          {
+            "type": "DR",
+            "eventId": 1027450,
+            "episodeId": 15,
+            "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+            "alertLevel": "Orange",
+            "date": "2026-05-21T00:00:00",
+            "toDate": "2026-12-10T11:15:36",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=15&eventtype=DR",
+            "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+            "iso3": "BDI"
+          }
+        ]
       },
       "ZMB": {
         "rainfall": {
@@ -466,11 +531,7 @@ window.PUBLIC_COUNTRY_DATA = {
           "referencePeriodEnd": "2026-09-30T23:59:59",
           "level": 0
         },
-        "idps": {
-          "population": 140261,
-          "referencePeriodEnd": "2024-12-31T23:59:59",
-          "level": 0
-        },
+        "idps": null,
         "conflict": {
           "events3m": 4,
           "previous3m": 27,
@@ -502,70 +563,64 @@ window.PUBLIC_COUNTRY_DATA = {
       "severity": "medium"
     },
     {
-      "scope": "Kenya",
-      "metric": "Conflict",
-      "text": "Political-violence events changed 32% over the latest 3 months.",
-      "severity": "medium"
-    },
-    {
-      "scope": "Burundi",
-      "metric": "Conflict",
-      "text": "Political-violence events changed 33% over the latest 3 months.",
-      "severity": "medium"
+      "scope": "Ethiopia",
+      "metric": "Disaster alert",
+      "text": "New GDACS alert: Forest fires in Ethiopia, South Sudan.",
+      "severity": "high"
     }
   ],
   "sources": {
     "World Bank": {
       "status": "ok",
-      "updatedAt": "2026-12-10T20:56:20.318Z"
+      "updatedAt": "2026-12-11T22:02:34.425Z"
     },
     "UNHCR": {
       "status": "ok",
-      "updatedAt": "2026-12-10T20:56:21.831Z"
+      "updatedAt": "2026-12-11T22:02:35.467Z"
     },
     "NOAA Niño 3.4": {
       "status": "ok",
-      "updatedAt": "2026-12-10T20:58:02.328Z",
+      "updatedAt": "2026-12-11T22:03:02.481Z",
       "note": "Monthly Niño 3.4 sea-surface-temperature anomaly (not absolute SST)"
     },
     "GDACS": {
       "status": "ok",
-      "updatedAt": "2026-12-10T20:59:20.511Z",
+      "updatedAt": "2026-12-11T22:03:31.861Z",
       "note": "Current disaster alerts matched using GDACS country/ISO fields"
     },
     "HDX HAPI · INFORM": {
       "status": "ok",
-      "updatedAt": "2026-12-10T20:57:38.688Z"
+      "updatedAt": "2026-12-11T22:02:40.202Z"
     },
     "HDX HAPI · CHIRPS": {
       "status": "ok",
-      "updatedAt": "2026-12-10T20:57:39.379Z"
+      "updatedAt": "2026-12-11T22:02:40.620Z"
     },
     "HDX HAPI · IPC": {
       "status": "ok",
-      "updatedAt": "2026-12-10T20:57:44.850Z"
+      "updatedAt": "2026-12-11T22:02:45.951Z"
     },
     "HDX HAPI · IDPs": {
       "status": "ok",
-      "updatedAt": "2026-12-10T20:57:47.740Z"
+      "updatedAt": "2026-12-11T22:02:48.188Z"
     },
     "HDX HAPI · ACLED aggregate": {
       "status": "ok",
-      "updatedAt": "2026-12-10T20:57:59.946Z"
+      "updatedAt": "2026-12-11T22:03:00.312Z"
     },
     "HDX HAPI · OCHA FTS": {
       "status": "ok",
-      "updatedAt": "2026-12-10T20:58:02.025Z"
+      "updatedAt": "2026-12-11T22:03:02.194Z"
     },
     "HDX HAPI · subnational": {
       "status": "stale",
       "updatedAt": "2026-09-05T16:58:58.389Z",
-      "lastAttempt": "2026-12-10T20:58:02.101Z",
+      "lastAttempt": "2026-12-11T22:03:02.235Z",
       "error": "404 Not Found"
     },
     "WFP CHIRPS via HDX": {
       "status": "ok",
-      "updatedAt": "2026-12-10T20:58:34.940Z",
+      "updatedAt": "2026-12-11T22:03:30.732Z",
       "note": "WFP pre-computed CHIRPS 1-month rainfall anomaly (r1q) downloaded directly from HDX.",
       "datasetUrl": "https://data.humdata.org/dataset/zmb-rainfall-subnational"
     }
@@ -594,20 +649,7 @@ window.PUBLIC_COUNTRY_DATA = {
         "refugees": 630939,
         "asylumSeekers": 226106
       },
-      "gdacs": [
-        {
-          "type": "DR",
-          "eventId": 1027450,
-          "episodeId": 15,
-          "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-          "alertLevel": "Orange",
-          "date": "2026-05-21T00:00:00",
-          "toDate": "2026-12-10T11:15:36",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=15&eventtype=DR",
-          "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-          "iso3": "BDI"
-        }
-      ],
+      "gdacs": [],
       "inform": {
         "overallRisk": 6,
         "riskClass": 4,
@@ -820,20 +862,7 @@ window.PUBLIC_COUNTRY_DATA = {
         "refugees": 1957555,
         "asylumSeekers": 74121
       },
-      "gdacs": [
-        {
-          "type": "DR",
-          "eventId": 1027450,
-          "episodeId": 15,
-          "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-          "alertLevel": "Orange",
-          "date": "2026-05-21T00:00:00",
-          "toDate": "2026-12-10T11:15:36",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=15&eventtype=DR",
-          "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-          "iso3": "BDI"
-        }
-      ],
+      "gdacs": [],
       "inform": {
         "overallRisk": 5.7,
         "riskClass": 4,
@@ -925,20 +954,7 @@ window.PUBLIC_COUNTRY_DATA = {
         "refugees": 117457,
         "asylumSeekers": 15745
       },
-      "gdacs": [
-        {
-          "type": "DR",
-          "eventId": 1027450,
-          "episodeId": 15,
-          "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-          "alertLevel": "Orange",
-          "date": "2026-05-21T00:00:00",
-          "toDate": "2026-12-10T11:15:36",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=15&eventtype=DR",
-          "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-          "iso3": "BDI"
-        }
-      ],
+      "gdacs": [],
       "inform": {
         "overallRisk": 4.3,
         "riskClass": 3,
@@ -1026,20 +1042,7 @@ window.PUBLIC_COUNTRY_DATA = {
         "refugees": 157929,
         "asylumSeekers": 1458
       },
-      "gdacs": [
-        {
-          "type": "DR",
-          "eventId": 1027450,
-          "episodeId": 15,
-          "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-          "alertLevel": "Orange",
-          "date": "2026-05-21T00:00:00",
-          "toDate": "2026-12-10T11:15:36",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=15&eventtype=DR",
-          "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-          "iso3": "BDI"
-        }
-      ],
+      "gdacs": [],
       "inform": {
         "overallRisk": 5.9,
         "riskClass": 4,
@@ -1081,7 +1084,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Dépressions de l’est",
+            "name": "Plateaux secs de l'est",
             "phase3Plus": 3224076
           },
           {
@@ -1208,16 +1211,16 @@ window.PUBLIC_COUNTRY_DATA = {
       },
       "gdacs": [
         {
-          "type": "DR",
-          "eventId": 1027450,
-          "episodeId": 15,
-          "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-          "alertLevel": "Orange",
-          "date": "2026-05-21T00:00:00",
-          "toDate": "2026-12-10T11:15:36",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=15&eventtype=DR",
-          "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-          "iso3": "BDI"
+          "type": "WF",
+          "eventId": 1034401,
+          "episodeId": 1,
+          "name": "Forest fires in Ethiopia, South Sudan",
+          "alertLevel": "Green",
+          "date": "2026-12-08T00:00:00",
+          "toDate": "2026-12-11T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034401&episodeid=1&eventtype=WF",
+          "country": "Ethiopia, South Sudan",
+          "iso3": "ETH"
         }
       ],
       "inform": {
