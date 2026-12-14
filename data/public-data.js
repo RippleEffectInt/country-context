@@ -1,7 +1,7 @@
 window.PUBLIC_COUNTRY_DATA = {
-  "generatedAt": "2026-12-13T19:57:58.598Z",
+  "generatedAt": "2026-12-14T22:44:33.561Z",
   "previous": {
-    "generatedAt": "2026-12-12T20:46:06.550Z",
+    "generatedAt": "2026-12-13T19:57:58.598Z",
     "global": {
       "enso": {
         "latest": {
@@ -443,13 +443,49 @@ window.PUBLIC_COUNTRY_DATA = {
         "gdacs": [
           {
             "type": "WF",
-            "eventId": 1034401,
+            "eventId": 1034440,
             "episodeId": 1,
             "name": "Forest fires in Ethiopia, South Sudan",
             "alertLevel": "Green",
+            "date": "2026-12-09T00:00:00",
+            "toDate": "2026-12-13T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034440&episodeid=1&eventtype=WF",
+            "country": "Ethiopia, South Sudan",
+            "iso3": "ETH"
+          },
+          {
+            "type": "WF",
+            "eventId": 1034401,
+            "episodeId": 3,
+            "name": "Forest fires in Ethiopia, South Sudan",
+            "alertLevel": "Green",
             "date": "2026-12-08T00:00:00",
-            "toDate": "2026-12-11T00:00:00",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034401&episodeid=1&eventtype=WF",
+            "toDate": "2026-12-13T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034401&episodeid=3&eventtype=WF",
+            "country": "Ethiopia, South Sudan",
+            "iso3": "ETH"
+          },
+          {
+            "type": "WF",
+            "eventId": 1034430,
+            "episodeId": 2,
+            "name": "Forest fires in Ethiopia, South Sudan",
+            "alertLevel": "Green",
+            "date": "2026-12-07T00:00:00",
+            "toDate": "2026-12-13T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034430&episodeid=2&eventtype=WF",
+            "country": "Ethiopia, South Sudan",
+            "iso3": "ETH"
+          },
+          {
+            "type": "WF",
+            "eventId": 1034369,
+            "episodeId": 4,
+            "name": "Forest fires in Ethiopia, South Sudan",
+            "alertLevel": "Green",
+            "date": "2026-12-06T00:00:00",
+            "toDate": "2026-12-13T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034369&episodeid=4&eventtype=WF",
             "country": "Ethiopia, South Sudan",
             "iso3": "ETH"
           }
@@ -514,55 +550,55 @@ window.PUBLIC_COUNTRY_DATA = {
   "sources": {
     "World Bank": {
       "status": "ok",
-      "updatedAt": "2026-12-13T19:57:59.517Z"
+      "updatedAt": "2026-12-14T22:44:35.180Z"
     },
     "UNHCR": {
       "status": "ok",
-      "updatedAt": "2026-12-13T19:58:00.783Z"
+      "updatedAt": "2026-12-14T22:44:36.497Z"
     },
     "NOAA Niño 3.4": {
       "status": "ok",
-      "updatedAt": "2026-12-13T19:58:26.284Z",
+      "updatedAt": "2026-12-14T22:45:06.200Z",
       "note": "Monthly Niño 3.4 sea-surface-temperature anomaly (not absolute SST)"
     },
     "GDACS": {
       "status": "ok",
-      "updatedAt": "2026-12-13T19:58:53.863Z",
+      "updatedAt": "2026-12-14T22:46:03.203Z",
       "note": "Current disaster alerts matched using GDACS country/ISO fields"
     },
     "HDX HAPI · INFORM": {
       "status": "ok",
-      "updatedAt": "2026-12-13T19:58:04.954Z"
+      "updatedAt": "2026-12-14T22:44:40.855Z"
     },
     "HDX HAPI · CHIRPS": {
       "status": "ok",
-      "updatedAt": "2026-12-13T19:58:05.237Z"
+      "updatedAt": "2026-12-14T22:44:41.480Z"
     },
     "HDX HAPI · IPC": {
       "status": "ok",
-      "updatedAt": "2026-12-13T19:58:10.687Z"
+      "updatedAt": "2026-12-14T22:44:47.545Z"
     },
     "HDX HAPI · IDPs": {
       "status": "ok",
-      "updatedAt": "2026-12-13T19:58:12.934Z"
+      "updatedAt": "2026-12-14T22:44:50.963Z"
     },
     "HDX HAPI · ACLED aggregate": {
       "status": "ok",
-      "updatedAt": "2026-12-13T19:58:24.188Z"
+      "updatedAt": "2026-12-14T22:45:03.804Z"
     },
     "HDX HAPI · OCHA FTS": {
       "status": "ok",
-      "updatedAt": "2026-12-13T19:58:26.017Z"
+      "updatedAt": "2026-12-14T22:45:05.859Z"
     },
     "HDX HAPI · subnational": {
       "status": "stale",
       "updatedAt": "2026-09-05T16:58:58.389Z",
-      "lastAttempt": "2026-12-13T19:58:26.069Z",
+      "lastAttempt": "2026-12-14T22:45:05.935Z",
       "error": "404 Not Found"
     },
     "WFP CHIRPS via HDX": {
       "status": "ok",
-      "updatedAt": "2026-12-13T19:58:52.084Z",
+      "updatedAt": "2026-12-14T22:46:01.423Z",
       "note": "WFP pre-computed CHIRPS 1-month rainfall anomaly (r1q) downloaded directly from HDX.",
       "datasetUrl": "https://data.humdata.org/dataset/zmb-rainfall-subnational"
     }
@@ -637,7 +673,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Kalobeyei",
+            "name": "Dadaab",
             "phase3Plus": 6644772
           },
           {
@@ -1154,49 +1190,13 @@ window.PUBLIC_COUNTRY_DATA = {
       "gdacs": [
         {
           "type": "WF",
-          "eventId": 1034440,
-          "episodeId": 1,
-          "name": "Forest fires in Ethiopia, South Sudan",
-          "alertLevel": "Green",
-          "date": "2026-12-09T00:00:00",
-          "toDate": "2026-12-13T00:00:00",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034440&episodeid=1&eventtype=WF",
-          "country": "Ethiopia, South Sudan",
-          "iso3": "ETH"
-        },
-        {
-          "type": "WF",
-          "eventId": 1034401,
-          "episodeId": 3,
-          "name": "Forest fires in Ethiopia, South Sudan",
-          "alertLevel": "Green",
-          "date": "2026-12-08T00:00:00",
-          "toDate": "2026-12-13T00:00:00",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034401&episodeid=3&eventtype=WF",
-          "country": "Ethiopia, South Sudan",
-          "iso3": "ETH"
-        },
-        {
-          "type": "WF",
-          "eventId": 1034430,
-          "episodeId": 2,
-          "name": "Forest fires in Ethiopia, South Sudan",
-          "alertLevel": "Green",
-          "date": "2026-12-07T00:00:00",
-          "toDate": "2026-12-13T00:00:00",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034430&episodeid=2&eventtype=WF",
-          "country": "Ethiopia, South Sudan",
-          "iso3": "ETH"
-        },
-        {
-          "type": "WF",
           "eventId": 1034369,
-          "episodeId": 4,
+          "episodeId": 6,
           "name": "Forest fires in Ethiopia, South Sudan",
           "alertLevel": "Green",
           "date": "2026-12-06T00:00:00",
-          "toDate": "2026-12-13T00:00:00",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034369&episodeid=4&eventtype=WF",
+          "toDate": "2026-12-14T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034369&episodeid=6&eventtype=WF",
           "country": "Ethiopia, South Sudan",
           "iso3": "ETH"
         }
