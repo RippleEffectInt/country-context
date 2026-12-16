@@ -1,7 +1,7 @@
 window.PUBLIC_COUNTRY_DATA = {
-  "generatedAt": "2026-12-16T01:14:58.167Z",
+  "generatedAt": "2026-12-16T15:59:59.129Z",
   "previous": {
-    "generatedAt": "2026-12-14T22:44:33.561Z",
+    "generatedAt": "2026-12-16T01:14:58.167Z",
     "global": {
       "enso": {
         "latest": {
@@ -207,9 +207,9 @@ window.PUBLIC_COUNTRY_DATA = {
     "countries": {
       "KEN": {
         "rainfall": {
-          "anomalyPct": 90.36081997460643,
+          "anomalyPct": 97.28299652280569,
           "referencePeriodStart": null,
-          "referencePeriodEnd": "2026-11-21",
+          "referencePeriodEnd": "2026-12-01",
           "aggregationPeriod": "one_month",
           "adminUnits": 8,
           "source": "WFP CHIRPS via HDX"
@@ -257,9 +257,9 @@ window.PUBLIC_COUNTRY_DATA = {
       },
       "UGA": {
         "rainfall": {
-          "anomalyPct": 71.54844893918619,
+          "anomalyPct": 73.25748903100312,
           "referencePeriodStart": null,
-          "referencePeriodEnd": "2026-11-21",
+          "referencePeriodEnd": "2026-12-01",
           "aggregationPeriod": "one_month",
           "adminUnits": 4,
           "source": "WFP CHIRPS via HDX"
@@ -307,9 +307,9 @@ window.PUBLIC_COUNTRY_DATA = {
       },
       "RWA": {
         "rainfall": {
-          "anomalyPct": 117.52306653553299,
+          "anomalyPct": 131.58359247461928,
           "referencePeriodStart": null,
-          "referencePeriodEnd": "2026-11-21",
+          "referencePeriodEnd": "2026-12-01",
           "aggregationPeriod": "one_month",
           "adminUnits": 5,
           "source": "WFP CHIRPS via HDX"
@@ -348,9 +348,9 @@ window.PUBLIC_COUNTRY_DATA = {
       },
       "BDI": {
         "rainfall": {
-          "anomalyPct": 139.51093544278606,
+          "anomalyPct": 138.54279097014924,
           "referencePeriodStart": null,
-          "referencePeriodEnd": "2026-11-21",
+          "referencePeriodEnd": "2026-12-01",
           "aggregationPeriod": "one_month",
           "adminUnits": 18,
           "source": "WFP CHIRPS via HDX"
@@ -370,7 +370,11 @@ window.PUBLIC_COUNTRY_DATA = {
           "referencePeriodEnd": "2026-10-31T23:59:59",
           "level": 0
         },
-        "idps": null,
+        "idps": {
+          "population": 103070,
+          "referencePeriodEnd": "2026-07-31T23:59:59",
+          "level": 0
+        },
         "conflict": {
           "events3m": 1,
           "previous3m": 5,
@@ -394,9 +398,9 @@ window.PUBLIC_COUNTRY_DATA = {
       },
       "ETH": {
         "rainfall": {
-          "anomalyPct": 88.51274934394647,
+          "anomalyPct": 101.09947459310645,
           "referencePeriodStart": null,
-          "referencePeriodEnd": "2026-11-21",
+          "referencePeriodEnd": "2026-12-01",
           "aggregationPeriod": "one_month",
           "adminUnits": 11,
           "source": "WFP CHIRPS via HDX"
@@ -457,9 +461,9 @@ window.PUBLIC_COUNTRY_DATA = {
       },
       "ZMB": {
         "rainfall": {
-          "anomalyPct": 94.89272804699209,
+          "anomalyPct": 101.72379769503749,
           "referencePeriodStart": null,
-          "referencePeriodEnd": "2026-11-21",
+          "referencePeriodEnd": "2026-12-01",
           "aggregationPeriod": "one_month",
           "adminUnits": 10,
           "source": "WFP CHIRPS via HDX"
@@ -479,7 +483,11 @@ window.PUBLIC_COUNTRY_DATA = {
           "referencePeriodEnd": "2026-09-30T23:59:59",
           "level": 0
         },
-        "idps": null,
+        "idps": {
+          "population": 140261,
+          "referencePeriodEnd": "2024-12-31T23:59:59",
+          "level": 0
+        },
         "conflict": {
           "events3m": 0,
           "previous3m": 24,
@@ -514,57 +522,57 @@ window.PUBLIC_COUNTRY_DATA = {
   "sources": {
     "World Bank": {
       "status": "ok",
-      "updatedAt": "2026-12-16T01:16:25.377Z"
+      "updatedAt": "2026-12-16T15:59:59.471Z"
     },
     "UNHCR": {
       "status": "ok",
-      "updatedAt": "2026-12-16T01:16:26.683Z"
+      "updatedAt": "2026-12-16T16:00:04.164Z"
     },
     "NOAA Niño 3.4": {
       "status": "ok",
-      "updatedAt": "2026-12-16T01:19:34.927Z",
+      "updatedAt": "2026-12-16T16:01:18.243Z",
       "note": "Monthly Niño 3.4 sea-surface-temperature anomaly (not absolute SST)"
     },
     "GDACS": {
       "status": "stale",
-      "updatedAt": "2026-12-14T22:46:03.203Z",
-      "note": "GDACS refresh failed; last-good disaster alerts retained",
-      "lastAttempt": "2026-12-16T01:28:12.769Z",
-      "error": "GDACS 400 Bad Request"
+      "updatedAt": "2026-12-16T16:00:29.803Z",
+      "lastAttempt": "2026-12-16T16:15:13.197Z",
+      "error": "GDACS 400 Bad Request",
+      "note": "GDACS refresh failed; last-good disaster alerts retained"
     },
     "HDX HAPI · INFORM": {
       "status": "ok",
-      "updatedAt": "2026-12-16T01:19:08.137Z"
+      "updatedAt": "2026-12-16T16:00:33.102Z"
     },
     "HDX HAPI · CHIRPS": {
       "status": "ok",
-      "updatedAt": "2026-12-16T01:19:11.473Z"
+      "updatedAt": "2026-12-16T16:00:33.747Z"
     },
     "HDX HAPI · IPC": {
       "status": "ok",
-      "updatedAt": "2026-12-16T01:19:16.689Z"
+      "updatedAt": "2026-12-16T16:00:40.732Z"
     },
     "HDX HAPI · IDPs": {
       "status": "ok",
-      "updatedAt": "2026-12-16T01:19:20.898Z"
+      "updatedAt": "2026-12-16T16:00:44.884Z"
     },
     "HDX HAPI · ACLED aggregate": {
       "status": "ok",
-      "updatedAt": "2026-12-16T01:19:32.435Z"
+      "updatedAt": "2026-12-16T16:01:15.893Z"
     },
     "HDX HAPI · OCHA FTS": {
       "status": "ok",
-      "updatedAt": "2026-12-16T01:19:34.562Z"
+      "updatedAt": "2026-12-16T16:01:18.022Z"
     },
     "HDX HAPI · subnational": {
       "status": "stale",
       "updatedAt": "2026-09-05T16:58:58.389Z",
-      "lastAttempt": "2026-12-16T01:19:34.697Z",
+      "lastAttempt": "2026-12-16T16:01:18.094Z",
       "error": "404 Not Found"
     },
     "WFP CHIRPS via HDX": {
       "status": "ok",
-      "updatedAt": "2026-12-16T01:20:11.961Z",
+      "updatedAt": "2026-12-16T16:03:01.345Z",
       "note": "WFP pre-computed CHIRPS 1-month rainfall anomaly (r1q) downloaded directly from HDX.",
       "datasetUrl": "https://data.humdata.org/dataset/zmb-rainfall-subnational"
     }
@@ -639,7 +647,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Kalobeyei",
+            "name": "Arid and Semi-Arid Lands (ASALs)",
             "phase3Plus": 6644772
           },
           {
@@ -1032,7 +1040,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Dépressions de l’est",
+            "name": "Crête congo Nil",
             "phase3Plus": 3224076
           },
           {
@@ -1157,20 +1165,7 @@ window.PUBLIC_COUNTRY_DATA = {
         "refugees": 1014654,
         "asylumSeekers": 110877
       },
-      "gdacs": [
-        {
-          "type": "WF",
-          "eventId": 1034369,
-          "episodeId": 6,
-          "name": "Forest fires in Ethiopia, South Sudan",
-          "alertLevel": "Green",
-          "date": "2026-12-06T00:00:00",
-          "toDate": "2026-12-14T00:00:00",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034369&episodeid=6&eventtype=WF",
-          "country": "Ethiopia, South Sudan",
-          "iso3": "ETH"
-        }
-      ],
+      "gdacs": [],
       "inform": {
         "overallRisk": 7.1,
         "riskClass": 5,

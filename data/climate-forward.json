@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-16T01:28:39.441Z",
+  "generatedAt": "2026-12-16T16:21:02.260Z",
   "sources": {
     "ICPAC weekly forecast": {
       "status": "ok",
       "period": "15 - 22 December 2026",
       "url": "https://www.icpac.net/weekly-forecast/",
-      "updatedAt": "2026-12-16T01:28:13.814Z"
+      "updatedAt": "2026-12-16T16:15:13.905Z"
     },
     "ICPAC seasonal forecast": {
       "status": "ok",
       "period": "Latest seasonal forecast",
       "url": "https://www.icpac.net/seasonal-forecast/",
-      "updatedAt": "2026-12-16T01:28:15.991Z"
+      "updatedAt": "2026-12-16T16:15:16.060Z"
     },
     "East Africa Drought Watch": {
       "status": "stale",
       "period": "11 August 2026",
       "url": "https://droughtwatch.icpac.net/report-v2/",
-      "updatedAt": "2026-12-16T01:28:16.432Z",
+      "updatedAt": "2026-12-16T16:15:17.449Z",
       "error": "Drought Watch page loaded but CDI percentages were not parseable"
     },
     "SADC / SARCOF-33": {
       "status": "ok",
       "period": "August 27, 2026",
       "url": "https://www.sadc.int/latest-news/sadc-outlook-favours-drier-conditions-across-much-southern-africa-during-202627-rainy",
-      "updatedAt": "2026-12-16T01:28:17.840Z",
+      "updatedAt": "2026-12-16T16:15:18.913Z",
       "error": "fetch failed"
     },
     "NOAA GFS spatial forecast": {
       "status": "ok",
       "url": "https://open-meteo.com/en/docs/gfs-api",
       "period": "2026-12-16 to 2026-12-22",
-      "updatedAt": "2026-12-16T01:28:39.441Z"
+      "updatedAt": "2026-12-16T16:21:02.260Z"
     },
     "ECMWF EC46 subseasonal outlook": {
       "status": "ok",
       "url": "https://open-meteo.com/en/docs/seasonal-forecast-api",
       "period": "2026-12-28 to 2027-01-17",
-      "updatedAt": "2026-12-16T01:28:39.441Z"
+      "updatedAt": "2026-12-16T16:21:02.260Z"
     },
     "Country boundary geometry": {
       "status": "cached",
       "url": "https://github.com/johan/world.geo.json",
       "period": "current",
-      "updatedAt": "2026-12-16T01:28:36.203Z",
+      "updatedAt": "2026-12-16T16:20:58.611Z",
       "error": "502 Bad Gateway"
     }
   },
@@ -88,19 +88,19 @@
         "sampleCount": 22,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 3.8,
-          "meanMm": 6,
+          "medianMm": 5.8,
+          "meanMm": 5.8,
           "minMm": 0,
-          "maxMm": 27,
-          "drySharePct": 59,
+          "maxMm": 15.4,
+          "drySharePct": 45,
           "heavySharePct": 0,
           "veryHeavySharePct": 0,
-          "wettestZone": "western"
+          "wettestZone": "southern-eastern"
         },
         "temperature": {
-          "meanDailyMaxC": 32.9,
-          "hotSharePct": 32,
-          "hottestZone": "eastern"
+          "meanDailyMaxC": 32.8,
+          "hotSharePct": 27,
+          "hottestZone": "northern-western"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
       },
@@ -165,18 +165,18 @@
         "sampleCount": 26,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 7.3,
-          "meanMm": 14.2,
+          "medianMm": 5.2,
+          "meanMm": 13,
           "minMm": 0,
-          "maxMm": 48.5,
-          "drySharePct": 46,
-          "heavySharePct": 0,
+          "maxMm": 51.5,
+          "drySharePct": 50,
+          "heavySharePct": 4,
           "veryHeavySharePct": 0,
           "wettestZone": "southern-eastern"
         },
         "temperature": {
-          "meanDailyMaxC": 30.3,
-          "hotSharePct": 8,
+          "meanDailyMaxC": 30.2,
+          "hotSharePct": 15,
           "hottestZone": "northern"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
@@ -242,19 +242,19 @@
         "sampleCount": 21,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 60.8,
-          "meanMm": 62.7,
-          "minMm": 32.5,
-          "maxMm": 101.2,
+          "medianMm": 48.8,
+          "meanMm": 57.6,
+          "minMm": 21.8,
+          "maxMm": 109.1,
           "drySharePct": 0,
-          "heavySharePct": 62,
+          "heavySharePct": 48,
           "veryHeavySharePct": 5,
-          "wettestZone": "southern"
+          "wettestZone": "southern-western"
         },
         "temperature": {
-          "meanDailyMaxC": 24.1,
+          "meanDailyMaxC": 24,
           "hotSharePct": 0,
-          "hottestZone": "northern-eastern"
+          "hottestZone": "eastern"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
       },
@@ -319,17 +319,17 @@
         "sampleCount": 21,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 84.3,
-          "meanMm": 80.2,
-          "minMm": 37.8,
-          "maxMm": 107.3,
+          "medianMm": 77,
+          "meanMm": 76.3,
+          "minMm": 35,
+          "maxMm": 111.9,
           "drySharePct": 0,
-          "heavySharePct": 95,
-          "veryHeavySharePct": 14,
+          "heavySharePct": 90,
+          "veryHeavySharePct": 10,
           "wettestZone": "western"
         },
         "temperature": {
-          "meanDailyMaxC": 24.3,
+          "meanDailyMaxC": 24.5,
           "hotSharePct": 0,
           "hottestZone": "southern-western"
         },
@@ -396,12 +396,12 @@
         "sampleCount": 20,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 0.1,
-          "meanMm": 3.3,
+          "medianMm": 0,
+          "meanMm": 2.3,
           "minMm": 0,
-          "maxMm": 51.2,
+          "maxMm": 28.8,
           "drySharePct": 90,
-          "heavySharePct": 5,
+          "heavySharePct": 0,
           "veryHeavySharePct": 0,
           "wettestZone": "northern"
         },
@@ -470,18 +470,18 @@
         "sampleCount": 19,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 53.2,
-          "meanMm": 53.5,
+          "medianMm": 57.3,
+          "meanMm": 53.4,
           "minMm": 7.7,
-          "maxMm": 154.2,
+          "maxMm": 121.8,
           "drySharePct": 0,
           "heavySharePct": 58,
           "veryHeavySharePct": 11,
           "wettestZone": "northern-eastern"
         },
         "temperature": {
-          "meanDailyMaxC": 28.7,
-          "hotSharePct": 0,
+          "meanDailyMaxC": 29.5,
+          "hotSharePct": 5,
           "hottestZone": "southern-eastern"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
