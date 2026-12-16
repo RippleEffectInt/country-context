@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-14T22:46:31.269Z",
+  "generatedAt": "2026-12-16T01:28:39.441Z",
   "sources": {
     "ICPAC weekly forecast": {
       "status": "ok",
-      "period": "08 - 15 December 2026",
+      "period": "15 - 22 December 2026",
       "url": "https://www.icpac.net/weekly-forecast/",
-      "updatedAt": "2026-12-14T22:46:04.187Z"
+      "updatedAt": "2026-12-16T01:28:13.814Z"
     },
     "ICPAC seasonal forecast": {
       "status": "ok",
       "period": "Latest seasonal forecast",
       "url": "https://www.icpac.net/seasonal-forecast/",
-      "updatedAt": "2026-12-14T22:46:06.108Z"
+      "updatedAt": "2026-12-16T01:28:15.991Z"
     },
     "East Africa Drought Watch": {
       "status": "stale",
       "period": "11 August 2026",
       "url": "https://droughtwatch.icpac.net/report-v2/",
-      "updatedAt": "2026-12-14T22:46:06.990Z",
+      "updatedAt": "2026-12-16T01:28:16.432Z",
       "error": "Drought Watch page loaded but CDI percentages were not parseable"
     },
     "SADC / SARCOF-33": {
       "status": "ok",
       "period": "August 27, 2026",
       "url": "https://www.sadc.int/latest-news/sadc-outlook-favours-drier-conditions-across-much-southern-africa-during-202627-rainy",
-      "updatedAt": "2026-12-14T22:46:08.264Z",
+      "updatedAt": "2026-12-16T01:28:17.840Z",
       "error": "fetch failed"
     },
     "NOAA GFS spatial forecast": {
       "status": "ok",
       "url": "https://open-meteo.com/en/docs/gfs-api",
-      "period": "2026-12-14 to 2026-12-20",
-      "updatedAt": "2026-12-14T22:46:31.268Z"
+      "period": "2026-12-16 to 2026-12-22",
+      "updatedAt": "2026-12-16T01:28:39.441Z"
     },
     "ECMWF EC46 subseasonal outlook": {
       "status": "ok",
       "url": "https://open-meteo.com/en/docs/seasonal-forecast-api",
-      "period": "2026-12-21 to 2027-01-17",
-      "updatedAt": "2026-12-14T22:46:31.269Z"
+      "period": "2026-12-28 to 2027-01-17",
+      "updatedAt": "2026-12-16T01:28:39.441Z"
     },
     "Country boundary geometry": {
       "status": "cached",
       "url": "https://github.com/johan/world.geo.json",
       "period": "current",
-      "updatedAt": "2026-12-14T22:46:27.523Z",
+      "updatedAt": "2026-12-16T01:28:36.203Z",
       "error": "502 Bad Gateway"
     }
   },
   "countries": {
     "KEN": {
       "weekly": {
-        "period": "08 - 15 December 2026",
-        "rainfall": "Parts of central and northern Kenya — more than usual rainfall expected. Southern to coastal regions of Kenya — less than usual rainfall expected.",
+        "period": "15 - 22 December 2026",
+        "rainfall": "Western and central Kenya; northern and central Somalia; western — more than usual rainfall expected.",
         "rainfallScope": "country-or-subnational",
         "temperature": "Warmer than usual temperatures expected over most parts of the GHA.",
         "temperatureScope": "regional",
-        "heavyRain": "North-eastern parts of Kenya — rainfall exceeding the 90th percentile expected.",
+        "heavyRain": "Northern to southern Kenya — rainfall exceeding the 90th percentile expected.",
         "heavyRainScope": "country-or-subnational",
         "heatStress": "Coastal and north-western Kenya — elevated heat stress within the ‘extreme caution’ category expected.",
         "heatStressScope": "country-or-subnational",
-        "flood": "Flooding incidences are expected in few parts of Tanzania, parts of Rwanda, parts of Burundi, parts of South Sudan and parts of Kenya.",
-        "floodScope": "country-or-subnational",
+        "flood": "No specific flood update is listed for Kenya in the latest ICPAC bulletin. This does not mean there is no local flood risk.",
+        "floodScope": "none",
         "url": "https://www.icpac.net/weekly-forecast/"
       },
       "seasonal": {
@@ -81,45 +81,45 @@
         "url": "https://droughtwatch.icpac.net/report-v2/"
       },
       "spatial7d": {
-        "periodStart": "2026-12-14",
-        "periodEnd": "2026-12-20",
+        "periodStart": "2026-12-16",
+        "periodEnd": "2026-12-22",
         "model": "NOAA GFS global",
         "resolution": "about 0.11° to 0.25°",
         "sampleCount": 22,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 2.5,
-          "meanMm": 10.6,
+          "medianMm": 3.8,
+          "meanMm": 6,
           "minMm": 0,
-          "maxMm": 62.2,
-          "drySharePct": 55,
-          "heavySharePct": 5,
+          "maxMm": 27,
+          "drySharePct": 59,
+          "heavySharePct": 0,
           "veryHeavySharePct": 0,
-          "wettestZone": "southern-eastern"
+          "wettestZone": "western"
         },
         "temperature": {
-          "meanDailyMaxC": 33.2,
-          "hotSharePct": 36,
+          "meanDailyMaxC": 32.9,
+          "hotSharePct": 32,
           "hottestZone": "eastern"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
       },
       "subseasonal": {
-        "periodStart": "2026-12-21",
+        "periodStart": "2026-12-28",
         "periodEnd": "2027-01-17",
         "model": "ECMWF EC46 ensemble mean",
         "resolution": "about 36 km",
         "sampleCount": 11,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianAnomalyMm": 17.3,
-          "wetterSharePct": 64,
+          "medianAnomalyMm": 17.8,
+          "wetterSharePct": 73,
           "drierSharePct": 0,
           "wettestZone": "southern"
         },
         "temperature": {
-          "medianAnomalyC": 1.4,
-          "warmerSharePct": 100,
+          "medianAnomalyC": 1.5,
+          "warmerSharePct": 82,
           "coolerSharePct": 0
         },
         "method": "EC46 weekly ensemble-mean anomalies sampled inside a real country polygon (cached country polygons) for roughly days 8–28. This is a broad area outlook, not a local weather forecast."
@@ -127,8 +127,8 @@
     },
     "UGA": {
       "weekly": {
-        "period": "08 - 15 December 2026",
-        "rainfall": "Most parts of Uganda — more than usual rainfall expected.",
+        "period": "15 - 22 December 2026",
+        "rainfall": "Northern and western Uganda — more than usual rainfall expected.",
         "rainfallScope": "country-or-subnational",
         "temperature": "Warmer than usual temperatures expected over most parts of the GHA.",
         "temperatureScope": "regional",
@@ -158,44 +158,44 @@
         "url": "https://droughtwatch.icpac.net/report-v2/"
       },
       "spatial7d": {
-        "periodStart": "2026-12-14",
-        "periodEnd": "2026-12-20",
+        "periodStart": "2026-12-16",
+        "periodEnd": "2026-12-22",
         "model": "NOAA GFS global",
         "resolution": "about 0.11° to 0.25°",
         "sampleCount": 26,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 5.6,
-          "meanMm": 12.6,
+          "medianMm": 7.3,
+          "meanMm": 14.2,
           "minMm": 0,
-          "maxMm": 45.6,
-          "drySharePct": 50,
+          "maxMm": 48.5,
+          "drySharePct": 46,
           "heavySharePct": 0,
           "veryHeavySharePct": 0,
           "wettestZone": "southern-eastern"
         },
         "temperature": {
           "meanDailyMaxC": 30.3,
-          "hotSharePct": 12,
+          "hotSharePct": 8,
           "hottestZone": "northern"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
       },
       "subseasonal": {
-        "periodStart": "2026-12-21",
+        "periodStart": "2026-12-28",
         "periodEnd": "2027-01-17",
         "model": "ECMWF EC46 ensemble mean",
         "resolution": "about 36 km",
         "sampleCount": 13,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianAnomalyMm": 26.4,
+          "medianAnomalyMm": 19.6,
           "wetterSharePct": 85,
           "drierSharePct": 0,
           "wettestZone": "southern-western"
         },
         "temperature": {
-          "medianAnomalyC": 1.5,
+          "medianAnomalyC": 1.7,
           "warmerSharePct": 100,
           "coolerSharePct": 0
         },
@@ -204,17 +204,17 @@
     },
     "RWA": {
       "weekly": {
-        "period": "08 - 15 December 2026",
+        "period": "15 - 22 December 2026",
         "rainfall": "Rwanda — more than usual rainfall expected.",
         "rainfallScope": "country-or-subnational",
         "temperature": "Warmer than usual temperatures expected over most parts of the GHA.",
         "temperatureScope": "regional",
-        "heavyRain": "Western parts of Rwanda — rainfall exceeding the 90th percentile expected.",
-        "heavyRainScope": "country-or-subnational",
+        "heavyRain": "No specific exceptional-rainfall signal is highlighted for Rwanda in the latest ICPAC bulletin.",
+        "heavyRainScope": "none",
         "heatStress": "No specific severe heat-stress signal is highlighted for Rwanda in the latest ICPAC bulletin.",
         "heatStressScope": "none",
-        "flood": "Flooding incidences are expected in few parts of Tanzania, parts of Rwanda, parts of Burundi, parts of South Sudan and parts of Kenya.",
-        "floodScope": "country-or-subnational",
+        "flood": "No specific flood update is listed for Rwanda in the latest ICPAC bulletin. This does not mean there is no local flood risk.",
+        "floodScope": "none",
         "url": "https://www.icpac.net/weekly-forecast/"
       },
       "seasonal": {
@@ -235,40 +235,40 @@
         "url": "https://droughtwatch.icpac.net/report-v2/"
       },
       "spatial7d": {
-        "periodStart": "2026-12-14",
-        "periodEnd": "2026-12-20",
+        "periodStart": "2026-12-16",
+        "periodEnd": "2026-12-22",
         "model": "NOAA GFS global",
         "resolution": "about 0.11° to 0.25°",
         "sampleCount": 21,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 40.1,
-          "meanMm": 46.7,
-          "minMm": 23.4,
-          "maxMm": 100.5,
+          "medianMm": 60.8,
+          "meanMm": 62.7,
+          "minMm": 32.5,
+          "maxMm": 101.2,
           "drySharePct": 0,
-          "heavySharePct": 38,
+          "heavySharePct": 62,
           "veryHeavySharePct": 5,
-          "wettestZone": "western"
+          "wettestZone": "southern"
         },
         "temperature": {
-          "meanDailyMaxC": 23.8,
+          "meanDailyMaxC": 24.1,
           "hotSharePct": 0,
           "hottestZone": "northern-eastern"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
       },
       "subseasonal": {
-        "periodStart": "2026-12-21",
+        "periodStart": "2026-12-28",
         "periodEnd": "2027-01-17",
         "model": "ECMWF EC46 ensemble mean",
         "resolution": "about 36 km",
         "sampleCount": 11,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianAnomalyMm": 19.9,
-          "wetterSharePct": 82,
-          "drierSharePct": 9,
+          "medianAnomalyMm": 18.7,
+          "wetterSharePct": 73,
+          "drierSharePct": 0,
           "wettestZone": "northern"
         },
         "temperature": {
@@ -281,17 +281,17 @@
     },
     "BDI": {
       "weekly": {
-        "period": "08 - 15 December 2026",
+        "period": "15 - 22 December 2026",
         "rainfall": "Burundi — more than usual rainfall expected.",
         "rainfallScope": "country-or-subnational",
         "temperature": "Warmer than usual temperatures expected over most parts of the GHA.",
         "temperatureScope": "regional",
-        "heavyRain": "Burundi — rainfall exceeding the 90th percentile expected.",
+        "heavyRain": "Central to eastern Burundi — rainfall exceeding the 90th percentile expected. As well as central to eastern Burundi — heavy rainfall (above 200mm) expected.",
         "heavyRainScope": "country-or-subnational",
         "heatStress": "No specific severe heat-stress signal is highlighted for Burundi in the latest ICPAC bulletin.",
         "heatStressScope": "none",
-        "flood": "Flooding incidences are expected in few parts of Tanzania, parts of Rwanda, parts of Burundi, parts of South Sudan and parts of Kenya.",
-        "floodScope": "country-or-subnational",
+        "flood": "No specific flood update is listed for Burundi in the latest ICPAC bulletin. This does not mean there is no local flood risk.",
+        "floodScope": "none",
         "url": "https://www.icpac.net/weekly-forecast/"
       },
       "seasonal": {
@@ -312,38 +312,38 @@
         "url": "https://droughtwatch.icpac.net/report-v2/"
       },
       "spatial7d": {
-        "periodStart": "2026-12-14",
-        "periodEnd": "2026-12-20",
+        "periodStart": "2026-12-16",
+        "periodEnd": "2026-12-22",
         "model": "NOAA GFS global",
         "resolution": "about 0.11° to 0.25°",
         "sampleCount": 21,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 63.4,
-          "meanMm": 63.6,
-          "minMm": 20.8,
-          "maxMm": 94.3,
+          "medianMm": 84.3,
+          "meanMm": 80.2,
+          "minMm": 37.8,
+          "maxMm": 107.3,
           "drySharePct": 0,
-          "heavySharePct": 81,
-          "veryHeavySharePct": 0,
-          "wettestZone": "southern"
+          "heavySharePct": 95,
+          "veryHeavySharePct": 14,
+          "wettestZone": "western"
         },
         "temperature": {
-          "meanDailyMaxC": 24.4,
+          "meanDailyMaxC": 24.3,
           "hotSharePct": 0,
           "hottestZone": "southern-western"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
       },
       "subseasonal": {
-        "periodStart": "2026-12-21",
+        "periodStart": "2026-12-28",
         "periodEnd": "2027-01-17",
         "model": "ECMWF EC46 ensemble mean",
         "resolution": "about 36 km",
         "sampleCount": 11,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianAnomalyMm": 18.4,
+          "medianAnomalyMm": 14.5,
           "wetterSharePct": 73,
           "drierSharePct": 9,
           "wettestZone": "southern-western"
@@ -358,8 +358,8 @@
     },
     "ETH": {
       "weekly": {
-        "period": "08 - 15 December 2026",
-        "rainfall": "Western Ethiopia — more than usual rainfall expected.",
+        "period": "15 - 22 December 2026",
+        "rainfall": "Central and southern Ethiopia — more than usual rainfall expected.",
         "rainfallScope": "country-or-subnational",
         "temperature": "Warmer than usual temperatures expected over most parts of the GHA.",
         "temperatureScope": "regional",
@@ -389,44 +389,44 @@
         "url": "https://droughtwatch.icpac.net/report-v2/"
       },
       "spatial7d": {
-        "periodStart": "2026-12-14",
-        "periodEnd": "2026-12-20",
+        "periodStart": "2026-12-16",
+        "periodEnd": "2026-12-22",
         "model": "NOAA GFS global",
         "resolution": "about 0.11° to 0.25°",
         "sampleCount": 20,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 0.2,
+          "medianMm": 0.1,
           "meanMm": 3.3,
           "minMm": 0,
-          "maxMm": 29.6,
-          "drySharePct": 75,
-          "heavySharePct": 0,
+          "maxMm": 51.2,
+          "drySharePct": 90,
+          "heavySharePct": 5,
           "veryHeavySharePct": 0,
           "wettestZone": "northern"
         },
         "temperature": {
           "meanDailyMaxC": 30.4,
-          "hotSharePct": 15,
-          "hottestZone": "southern-western"
+          "hotSharePct": 10,
+          "hottestZone": "western"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
       },
       "subseasonal": {
-        "periodStart": "2026-12-21",
+        "periodStart": "2026-12-28",
         "periodEnd": "2027-01-17",
         "model": "ECMWF EC46 ensemble mean",
         "resolution": "about 36 km",
         "sampleCount": 10,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianAnomalyMm": 3.4,
+          "medianAnomalyMm": 3.3,
           "wetterSharePct": 30,
           "drierSharePct": 0,
           "wettestZone": "southern-western"
         },
         "temperature": {
-          "medianAnomalyC": 1.6,
+          "medianAnomalyC": 1.8,
           "warmerSharePct": 100,
           "coolerSharePct": 0
         },
@@ -463,40 +463,40 @@
         "url": "https://www.sadc.int/latest-news/sadc-outlook-favours-drier-conditions-across-much-southern-africa-during-202627-rainy"
       },
       "spatial7d": {
-        "periodStart": "2026-12-14",
-        "periodEnd": "2026-12-20",
+        "periodStart": "2026-12-16",
+        "periodEnd": "2026-12-22",
         "model": "NOAA GFS global",
         "resolution": "about 0.11° to 0.25°",
         "sampleCount": 19,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 58.7,
-          "meanMm": 57.5,
-          "minMm": 11.2,
-          "maxMm": 88.2,
+          "medianMm": 53.2,
+          "meanMm": 53.5,
+          "minMm": 7.7,
+          "maxMm": 154.2,
           "drySharePct": 0,
-          "heavySharePct": 53,
-          "veryHeavySharePct": 0,
-          "wettestZone": "western"
+          "heavySharePct": 58,
+          "veryHeavySharePct": 11,
+          "wettestZone": "northern-eastern"
         },
         "temperature": {
-          "meanDailyMaxC": 26.2,
+          "meanDailyMaxC": 28.7,
           "hotSharePct": 0,
           "hottestZone": "southern-eastern"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
       },
       "subseasonal": {
-        "periodStart": "2026-12-21",
+        "periodStart": "2026-12-28",
         "periodEnd": "2027-01-17",
         "model": "ECMWF EC46 ensemble mean",
         "resolution": "about 36 km",
         "sampleCount": 10,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianAnomalyMm": -11,
+          "medianAnomalyMm": -7.9,
           "wetterSharePct": 20,
-          "drierSharePct": 80,
+          "drierSharePct": 50,
           "wettestZone": "western"
         },
         "temperature": {

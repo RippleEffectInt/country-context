@@ -1,7 +1,7 @@
 window.PUBLIC_COUNTRY_DATA = {
-  "generatedAt": "2026-12-14T22:44:33.561Z",
+  "generatedAt": "2026-12-16T01:14:58.167Z",
   "previous": {
-    "generatedAt": "2026-12-13T19:57:58.598Z",
+    "generatedAt": "2026-12-14T22:44:33.561Z",
     "global": {
       "enso": {
         "latest": {
@@ -443,49 +443,13 @@ window.PUBLIC_COUNTRY_DATA = {
         "gdacs": [
           {
             "type": "WF",
-            "eventId": 1034440,
-            "episodeId": 1,
-            "name": "Forest fires in Ethiopia, South Sudan",
-            "alertLevel": "Green",
-            "date": "2026-12-09T00:00:00",
-            "toDate": "2026-12-13T00:00:00",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034440&episodeid=1&eventtype=WF",
-            "country": "Ethiopia, South Sudan",
-            "iso3": "ETH"
-          },
-          {
-            "type": "WF",
-            "eventId": 1034401,
-            "episodeId": 3,
-            "name": "Forest fires in Ethiopia, South Sudan",
-            "alertLevel": "Green",
-            "date": "2026-12-08T00:00:00",
-            "toDate": "2026-12-13T00:00:00",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034401&episodeid=3&eventtype=WF",
-            "country": "Ethiopia, South Sudan",
-            "iso3": "ETH"
-          },
-          {
-            "type": "WF",
-            "eventId": 1034430,
-            "episodeId": 2,
-            "name": "Forest fires in Ethiopia, South Sudan",
-            "alertLevel": "Green",
-            "date": "2026-12-07T00:00:00",
-            "toDate": "2026-12-13T00:00:00",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034430&episodeid=2&eventtype=WF",
-            "country": "Ethiopia, South Sudan",
-            "iso3": "ETH"
-          },
-          {
-            "type": "WF",
             "eventId": 1034369,
-            "episodeId": 4,
+            "episodeId": 6,
             "name": "Forest fires in Ethiopia, South Sudan",
             "alertLevel": "Green",
             "date": "2026-12-06T00:00:00",
-            "toDate": "2026-12-13T00:00:00",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034369&episodeid=4&eventtype=WF",
+            "toDate": "2026-12-14T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034369&episodeid=6&eventtype=WF",
             "country": "Ethiopia, South Sudan",
             "iso3": "ETH"
           }
@@ -550,55 +514,57 @@ window.PUBLIC_COUNTRY_DATA = {
   "sources": {
     "World Bank": {
       "status": "ok",
-      "updatedAt": "2026-12-14T22:44:35.180Z"
+      "updatedAt": "2026-12-16T01:16:25.377Z"
     },
     "UNHCR": {
       "status": "ok",
-      "updatedAt": "2026-12-14T22:44:36.497Z"
+      "updatedAt": "2026-12-16T01:16:26.683Z"
     },
     "NOAA Niño 3.4": {
       "status": "ok",
-      "updatedAt": "2026-12-14T22:45:06.200Z",
+      "updatedAt": "2026-12-16T01:19:34.927Z",
       "note": "Monthly Niño 3.4 sea-surface-temperature anomaly (not absolute SST)"
     },
     "GDACS": {
-      "status": "ok",
+      "status": "stale",
       "updatedAt": "2026-12-14T22:46:03.203Z",
-      "note": "Current disaster alerts matched using GDACS country/ISO fields"
+      "note": "GDACS refresh failed; last-good disaster alerts retained",
+      "lastAttempt": "2026-12-16T01:28:12.769Z",
+      "error": "GDACS 400 Bad Request"
     },
     "HDX HAPI · INFORM": {
       "status": "ok",
-      "updatedAt": "2026-12-14T22:44:40.855Z"
+      "updatedAt": "2026-12-16T01:19:08.137Z"
     },
     "HDX HAPI · CHIRPS": {
       "status": "ok",
-      "updatedAt": "2026-12-14T22:44:41.480Z"
+      "updatedAt": "2026-12-16T01:19:11.473Z"
     },
     "HDX HAPI · IPC": {
       "status": "ok",
-      "updatedAt": "2026-12-14T22:44:47.545Z"
+      "updatedAt": "2026-12-16T01:19:16.689Z"
     },
     "HDX HAPI · IDPs": {
       "status": "ok",
-      "updatedAt": "2026-12-14T22:44:50.963Z"
+      "updatedAt": "2026-12-16T01:19:20.898Z"
     },
     "HDX HAPI · ACLED aggregate": {
       "status": "ok",
-      "updatedAt": "2026-12-14T22:45:03.804Z"
+      "updatedAt": "2026-12-16T01:19:32.435Z"
     },
     "HDX HAPI · OCHA FTS": {
       "status": "ok",
-      "updatedAt": "2026-12-14T22:45:05.859Z"
+      "updatedAt": "2026-12-16T01:19:34.562Z"
     },
     "HDX HAPI · subnational": {
       "status": "stale",
       "updatedAt": "2026-09-05T16:58:58.389Z",
-      "lastAttempt": "2026-12-14T22:45:05.935Z",
+      "lastAttempt": "2026-12-16T01:19:34.697Z",
       "error": "404 Not Found"
     },
     "WFP CHIRPS via HDX": {
       "status": "ok",
-      "updatedAt": "2026-12-14T22:46:01.423Z",
+      "updatedAt": "2026-12-16T01:20:11.961Z",
       "note": "WFP pre-computed CHIRPS 1-month rainfall anomaly (r1q) downloaded directly from HDX.",
       "datasetUrl": "https://data.humdata.org/dataset/zmb-rainfall-subnational"
     }
@@ -638,9 +604,9 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2025-12-31T23:59:59.999999"
       },
       "rainfall": {
-        "anomalyPct": 90.36081997460643,
+        "anomalyPct": 97.28299652280569,
         "referencePeriodStart": null,
-        "referencePeriodEnd": "2026-11-21",
+        "referencePeriodEnd": "2026-12-01",
         "aggregationPeriod": "one_month",
         "adminUnits": 8,
         "source": "WFP CHIRPS via HDX"
@@ -673,7 +639,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Dadaab",
+            "name": "Kalobeyei",
             "phase3Plus": 6644772
           },
           {
@@ -776,43 +742,43 @@ window.PUBLIC_COUNTRY_DATA = {
         "rainfall": [
           {
             "name": null,
-            "code": "KE008",
-            "anomalyPct": 74.61748
-          },
-          {
-            "name": null,
             "code": "KE037",
-            "anomalyPct": 78.308334
+            "anomalyPct": 74.65735
           },
           {
             "name": null,
             "code": "KE047",
-            "anomalyPct": 80.24750500000002
+            "anomalyPct": 86.10281
+          },
+          {
+            "name": null,
+            "code": "KE008",
+            "anomalyPct": 89.56757
           },
           {
             "name": null,
             "code": "KE019",
-            "anomalyPct": 84.200775
-          },
-          {
-            "name": null,
-            "code": "KE010",
-            "anomalyPct": 90.870865
+            "anomalyPct": 89.98159
           },
           {
             "name": null,
             "code": "KE023",
-            "anomalyPct": 94.28556
+            "anomalyPct": 95.104675
           },
           {
             "name": null,
             "code": "KE043",
-            "anomalyPct": 96.88674
+            "anomalyPct": 95.94188
+          },
+          {
+            "name": null,
+            "code": "KE010",
+            "anomalyPct": 102.07057
           },
           {
             "name": null,
             "code": "KE004",
-            "anomalyPct": 106.81036
+            "anomalyPct": 108.58594499999998
           }
         ]
       }
@@ -851,9 +817,9 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2025-12-31T23:59:59.999999"
       },
       "rainfall": {
-        "anomalyPct": 71.54844893918619,
+        "anomalyPct": 73.25748903100312,
         "referencePeriodStart": null,
-        "referencePeriodEnd": "2026-11-21",
+        "referencePeriodEnd": "2026-12-01",
         "aggregationPeriod": "one_month",
         "adminUnits": 4,
         "source": "WFP CHIRPS via HDX"
@@ -889,22 +855,22 @@ window.PUBLIC_COUNTRY_DATA = {
           {
             "name": null,
             "code": "UG3",
-            "anomalyPct": 64.99866928873496
+            "anomalyPct": 64.75558162158222
           },
           {
             "name": null,
             "code": "UG2",
-            "anomalyPct": 70.8871725959596
+            "anomalyPct": 65.96439748484848
           },
           {
             "name": null,
             "code": "UG1",
-            "anomalyPct": 71.16018613536122
+            "anomalyPct": 71.02670348669201
           },
           {
             "name": null,
             "code": "UG4",
-            "anomalyPct": 83.06637473570139
+            "anomalyPct": 93.41063511499097
           }
         ]
       }
@@ -943,9 +909,9 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2025-12-31T23:59:59.999999"
       },
       "rainfall": {
-        "anomalyPct": 117.52306653553299,
+        "anomalyPct": 131.58359247461928,
         "referencePeriodStart": null,
-        "referencePeriodEnd": "2026-11-21",
+        "referencePeriodEnd": "2026-12-01",
         "aggregationPeriod": "one_month",
         "adminUnits": 5,
         "source": "WFP CHIRPS via HDX"
@@ -971,28 +937,28 @@ window.PUBLIC_COUNTRY_DATA = {
         "rainfall": [
           {
             "name": null,
-            "code": "RW5",
-            "anomalyPct": 113.5326
+            "code": "RW3",
+            "anomalyPct": 122.43455
           },
           {
             "name": null,
             "code": "RW4",
-            "anomalyPct": 115.750595
+            "anomalyPct": 128.80922
           },
           {
             "name": null,
-            "code": "RW3",
-            "anomalyPct": 116.48011
+            "code": "RW5",
+            "anomalyPct": 130.33118
           },
           {
             "name": null,
             "code": "RW1",
-            "anomalyPct": 117.90871
+            "anomalyPct": 132.5878
           },
           {
             "name": null,
             "code": "RW2",
-            "anomalyPct": 125.35101999999999
+            "anomalyPct": 141.991
           }
         ]
       }
@@ -1031,9 +997,9 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2025-12-31T23:59:59.999999"
       },
       "rainfall": {
-        "anomalyPct": 139.51093544278606,
+        "anomalyPct": 138.54279097014924,
         "referencePeriodStart": null,
-        "referencePeriodEnd": "2026-11-21",
+        "referencePeriodEnd": "2026-12-01",
         "aggregationPeriod": "one_month",
         "adminUnits": 18,
         "source": "WFP CHIRPS via HDX"
@@ -1044,7 +1010,11 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2026-10-31T23:59:59",
         "level": 0
       },
-      "idps": null,
+      "idps": {
+        "population": 103070,
+        "referencePeriodEnd": "2026-07-31T23:59:59",
+        "level": 0
+      },
       "conflict": {
         "events3m": 1,
         "previous3m": 5,
@@ -1062,7 +1032,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Plateaux secs de l'est",
+            "name": "Dépressions de l’est",
             "phase3Plus": 3224076
           },
           {
@@ -1073,93 +1043,93 @@ window.PUBLIC_COUNTRY_DATA = {
         "rainfall": [
           {
             "name": null,
-            "code": "BDI005",
-            "anomalyPct": 120.306816
-          },
-          {
-            "name": null,
-            "code": "BDI007",
-            "anomalyPct": 125.45996
-          },
-          {
-            "name": null,
-            "code": "BDI011",
-            "anomalyPct": 127.9633
-          },
-          {
-            "name": null,
-            "code": "BDI016",
-            "anomalyPct": 128.79604
-          },
-          {
-            "name": null,
-            "code": "BDI009",
-            "anomalyPct": 128.84096
-          },
-          {
-            "name": null,
-            "code": "BDI012",
-            "anomalyPct": 130.59804
-          },
-          {
-            "name": null,
-            "code": "BDI001",
-            "anomalyPct": 132.54454
-          },
-          {
-            "name": null,
-            "code": "BDI008",
-            "anomalyPct": 133.74178
-          },
-          {
-            "name": null,
-            "code": "BDI014",
-            "anomalyPct": 134.92696
-          },
-          {
-            "name": null,
-            "code": "BDI006",
-            "anomalyPct": 135.0813
-          },
-          {
-            "name": null,
-            "code": "BDI013",
-            "anomalyPct": 144.2218
-          },
-          {
-            "name": null,
-            "code": "BDI004",
-            "anomalyPct": 145.09978000000004
-          },
-          {
-            "name": null,
-            "code": "BDI002",
-            "anomalyPct": 150.66335
-          },
-          {
-            "name": null,
-            "code": "BDI017",
-            "anomalyPct": 151.57164
-          },
-          {
-            "name": null,
-            "code": "BDI003",
-            "anomalyPct": 156.87225
-          },
-          {
-            "name": null,
-            "code": "BDI015",
-            "anomalyPct": 158.36075000000002
+            "code": "BDI010",
+            "anomalyPct": 126.95838
           },
           {
             "name": null,
             "code": "BDI018",
-            "anomalyPct": 159.05273
+            "anomalyPct": 127.33114000000002
           },
           {
             "name": null,
-            "code": "BDI010",
-            "anomalyPct": 160.00812999999997
+            "code": "BDI005",
+            "anomalyPct": 128.2645
+          },
+          {
+            "name": null,
+            "code": "BDI006",
+            "anomalyPct": 130.22661
+          },
+          {
+            "name": null,
+            "code": "BDI003",
+            "anomalyPct": 131.06377
+          },
+          {
+            "name": null,
+            "code": "BDI016",
+            "anomalyPct": 132.66637
+          },
+          {
+            "name": null,
+            "code": "BDI015",
+            "anomalyPct": 133.41321
+          },
+          {
+            "name": null,
+            "code": "BDI007",
+            "anomalyPct": 135.3668
+          },
+          {
+            "name": null,
+            "code": "BDI011",
+            "anomalyPct": 135.65384
+          },
+          {
+            "name": null,
+            "code": "BDI013",
+            "anomalyPct": 139.1142
+          },
+          {
+            "name": null,
+            "code": "BDI002",
+            "anomalyPct": 141.23718
+          },
+          {
+            "name": null,
+            "code": "BDI001",
+            "anomalyPct": 145.32063
+          },
+          {
+            "name": null,
+            "code": "BDI004",
+            "anomalyPct": 145.77603
+          },
+          {
+            "name": null,
+            "code": "BDI012",
+            "anomalyPct": 146.95879
+          },
+          {
+            "name": null,
+            "code": "BDI017",
+            "anomalyPct": 150
+          },
+          {
+            "name": null,
+            "code": "BDI008",
+            "anomalyPct": 151.3868
+          },
+          {
+            "name": null,
+            "code": "BDI009",
+            "anomalyPct": 154.00269
+          },
+          {
+            "name": null,
+            "code": "BDI014",
+            "anomalyPct": 155.87418
           }
         ]
       }
@@ -1211,9 +1181,9 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2025-12-31T23:59:59.999999"
       },
       "rainfall": {
-        "anomalyPct": 88.51274934394647,
+        "anomalyPct": 101.09947459310645,
         "referencePeriodStart": null,
-        "referencePeriodEnd": "2026-11-21",
+        "referencePeriodEnd": "2026-12-01",
         "aggregationPeriod": "one_month",
         "adminUnits": 11,
         "source": "WFP CHIRPS via HDX"
@@ -1247,58 +1217,58 @@ window.PUBLIC_COUNTRY_DATA = {
         "rainfall": [
           {
             "name": null,
-            "code": "ET05",
-            "anomalyPct": 59.138565
-          },
-          {
-            "name": null,
-            "code": "ET12",
-            "anomalyPct": 61.84187
-          },
-          {
-            "name": null,
-            "code": "ET06",
-            "anomalyPct": 72.15424
-          },
-          {
-            "name": null,
-            "code": "ET04",
-            "anomalyPct": 86.118996
-          },
-          {
-            "name": null,
-            "code": "ET07",
-            "anomalyPct": 98.26081
-          },
-          {
-            "name": null,
-            "code": "ET14",
-            "anomalyPct": 104.65117000000001
-          },
-          {
-            "name": null,
             "code": "ET15",
-            "anomalyPct": 105.737595
+            "anomalyPct": 63.29955
           },
           {
             "name": null,
             "code": "ET13",
-            "anomalyPct": 109.34912
+            "anomalyPct": 70.5048
+          },
+          {
+            "name": null,
+            "code": "ET12",
+            "anomalyPct": 78.33357
+          },
+          {
+            "name": null,
+            "code": "ET06",
+            "anomalyPct": 89.36451
+          },
+          {
+            "name": null,
+            "code": "ET05",
+            "anomalyPct": 90.1321
+          },
+          {
+            "name": null,
+            "code": "ET04",
+            "anomalyPct": 95.69336
+          },
+          {
+            "name": null,
+            "code": "ET07",
+            "anomalyPct": 105.39434
+          },
+          {
+            "name": null,
+            "code": "ET14",
+            "anomalyPct": 105.98625999999999
           },
           {
             "name": null,
             "code": "ET03",
-            "anomalyPct": 113.7107
+            "anomalyPct": 118.78896999999999
           },
           {
             "name": null,
             "code": "ET02",
-            "anomalyPct": 131.20294
+            "anomalyPct": 120.13464
           },
           {
             "name": null,
             "code": "ET01",
-            "anomalyPct": 135.02916
+            "anomalyPct": 127.75938399999998
           }
         ],
         "foodSecurity": [
@@ -1368,9 +1338,9 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2025-12-31T23:59:59.999999"
       },
       "rainfall": {
-        "anomalyPct": 94.89272804699209,
+        "anomalyPct": 101.72379769503749,
         "referencePeriodStart": null,
-        "referencePeriodEnd": "2026-11-21",
+        "referencePeriodEnd": "2026-12-01",
         "aggregationPeriod": "one_month",
         "adminUnits": 10,
         "source": "WFP CHIRPS via HDX"
@@ -1381,7 +1351,11 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2026-09-30T23:59:59",
         "level": 0
       },
-      "idps": null,
+      "idps": {
+        "population": 140261,
+        "referencePeriodEnd": "2024-12-31T23:59:59",
+        "level": 0
+      },
       "conflict": {
         "events3m": 0,
         "previous3m": 24,
@@ -1400,53 +1374,53 @@ window.PUBLIC_COUNTRY_DATA = {
         "rainfall": [
           {
             "name": null,
+            "code": "ZM105",
+            "anomalyPct": 88.824715
+          },
+          {
+            "name": null,
             "code": "ZM102",
-            "anomalyPct": 84.27985
+            "anomalyPct": 91.06218
           },
           {
             "name": null,
             "code": "ZM104",
-            "anomalyPct": 88.3599
-          },
-          {
-            "name": null,
-            "code": "ZM108",
-            "anomalyPct": 88.7344
+            "anomalyPct": 91.25581
           },
           {
             "name": null,
             "code": "ZM101",
-            "anomalyPct": 89.02636
+            "anomalyPct": 91.79644
+          },
+          {
+            "name": null,
+            "code": "ZM108",
+            "anomalyPct": 94.53032
           },
           {
             "name": null,
             "code": "ZM103",
-            "anomalyPct": 92.981735
-          },
-          {
-            "name": null,
-            "code": "ZM110",
-            "anomalyPct": 96.01928
-          },
-          {
-            "name": null,
-            "code": "ZM105",
-            "anomalyPct": 96.32274
+            "anomalyPct": 99.06778
           },
           {
             "name": null,
             "code": "ZM107",
-            "anomalyPct": 102.22608
+            "anomalyPct": 105.0013
           },
           {
             "name": null,
             "code": "ZM109",
-            "anomalyPct": 103.04328
+            "anomalyPct": 108.61778
+          },
+          {
+            "name": null,
+            "code": "ZM110",
+            "anomalyPct": 110.5715
           },
           {
             "name": null,
             "code": "ZM106",
-            "anomalyPct": 105.14778
+            "anomalyPct": 118.24654400000001
           }
         ],
         "foodSecurity": [
