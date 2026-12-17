@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-16T16:21:02.260Z",
+  "generatedAt": "2026-12-17T11:44:16.060Z",
   "sources": {
     "ICPAC weekly forecast": {
       "status": "ok",
       "period": "15 - 22 December 2026",
       "url": "https://www.icpac.net/weekly-forecast/",
-      "updatedAt": "2026-12-16T16:15:13.905Z"
+      "updatedAt": "2026-12-17T11:43:50.665Z"
     },
     "ICPAC seasonal forecast": {
       "status": "ok",
       "period": "Latest seasonal forecast",
       "url": "https://www.icpac.net/seasonal-forecast/",
-      "updatedAt": "2026-12-16T16:15:16.060Z"
+      "updatedAt": "2026-12-17T11:43:52.798Z"
     },
     "East Africa Drought Watch": {
       "status": "stale",
       "period": "11 August 2026",
       "url": "https://droughtwatch.icpac.net/report-v2/",
-      "updatedAt": "2026-12-16T16:15:17.449Z",
+      "updatedAt": "2026-12-17T11:43:53.378Z",
       "error": "Drought Watch page loaded but CDI percentages were not parseable"
     },
     "SADC / SARCOF-33": {
       "status": "ok",
       "period": "August 27, 2026",
       "url": "https://www.sadc.int/latest-news/sadc-outlook-favours-drier-conditions-across-much-southern-africa-during-202627-rainy",
-      "updatedAt": "2026-12-16T16:15:18.913Z",
+      "updatedAt": "2026-12-17T11:43:54.400Z",
       "error": "fetch failed"
     },
     "NOAA GFS spatial forecast": {
       "status": "ok",
       "url": "https://open-meteo.com/en/docs/gfs-api",
-      "period": "2026-12-16 to 2026-12-22",
-      "updatedAt": "2026-12-16T16:21:02.260Z"
+      "period": "2026-12-17 to 2026-12-23",
+      "updatedAt": "2026-12-17T11:44:16.060Z"
     },
     "ECMWF EC46 subseasonal outlook": {
       "status": "ok",
       "url": "https://open-meteo.com/en/docs/seasonal-forecast-api",
       "period": "2026-12-28 to 2027-01-17",
-      "updatedAt": "2026-12-16T16:21:02.260Z"
+      "updatedAt": "2026-12-17T11:44:16.060Z"
     },
     "Country boundary geometry": {
       "status": "cached",
       "url": "https://github.com/johan/world.geo.json",
       "period": "current",
-      "updatedAt": "2026-12-16T16:20:58.611Z",
+      "updatedAt": "2026-12-17T11:44:12.006Z",
       "error": "502 Bad Gateway"
     }
   },
@@ -81,26 +81,26 @@
         "url": "https://droughtwatch.icpac.net/report-v2/"
       },
       "spatial7d": {
-        "periodStart": "2026-12-16",
-        "periodEnd": "2026-12-22",
+        "periodStart": "2026-12-17",
+        "periodEnd": "2026-12-23",
         "model": "NOAA GFS global",
         "resolution": "about 0.11° to 0.25°",
         "sampleCount": 22,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 5.8,
-          "meanMm": 5.8,
+          "medianMm": 2.2,
+          "meanMm": 5.7,
           "minMm": 0,
-          "maxMm": 15.4,
-          "drySharePct": 45,
+          "maxMm": 22,
+          "drySharePct": 64,
           "heavySharePct": 0,
           "veryHeavySharePct": 0,
-          "wettestZone": "southern-eastern"
+          "wettestZone": "western"
         },
         "temperature": {
-          "meanDailyMaxC": 32.8,
-          "hotSharePct": 27,
-          "hottestZone": "northern-western"
+          "meanDailyMaxC": 33.2,
+          "hotSharePct": 32,
+          "hottestZone": "eastern"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
       },
@@ -112,13 +112,13 @@
         "sampleCount": 11,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianAnomalyMm": 17.8,
+          "medianAnomalyMm": 19.7,
           "wetterSharePct": 73,
           "drierSharePct": 0,
           "wettestZone": "southern"
         },
         "temperature": {
-          "medianAnomalyC": 1.5,
+          "medianAnomalyC": 1.4,
           "warmerSharePct": 82,
           "coolerSharePct": 0
         },
@@ -158,25 +158,25 @@
         "url": "https://droughtwatch.icpac.net/report-v2/"
       },
       "spatial7d": {
-        "periodStart": "2026-12-16",
-        "periodEnd": "2026-12-22",
+        "periodStart": "2026-12-17",
+        "periodEnd": "2026-12-23",
         "model": "NOAA GFS global",
         "resolution": "about 0.11° to 0.25°",
         "sampleCount": 26,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 5.2,
-          "meanMm": 13,
+          "medianMm": 5.5,
+          "meanMm": 12.6,
           "minMm": 0,
-          "maxMm": 51.5,
-          "drySharePct": 50,
+          "maxMm": 59.7,
+          "drySharePct": 46,
           "heavySharePct": 4,
           "veryHeavySharePct": 0,
-          "wettestZone": "southern-eastern"
+          "wettestZone": "southern-western"
         },
         "temperature": {
-          "meanDailyMaxC": 30.2,
-          "hotSharePct": 15,
+          "meanDailyMaxC": 30.3,
+          "hotSharePct": 12,
           "hottestZone": "northern"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
@@ -189,13 +189,13 @@
         "sampleCount": 13,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianAnomalyMm": 19.6,
+          "medianAnomalyMm": 17.5,
           "wetterSharePct": 85,
           "drierSharePct": 0,
           "wettestZone": "southern-western"
         },
         "temperature": {
-          "medianAnomalyC": 1.7,
+          "medianAnomalyC": 1.8,
           "warmerSharePct": 100,
           "coolerSharePct": 0
         },
@@ -235,26 +235,26 @@
         "url": "https://droughtwatch.icpac.net/report-v2/"
       },
       "spatial7d": {
-        "periodStart": "2026-12-16",
-        "periodEnd": "2026-12-22",
+        "periodStart": "2026-12-17",
+        "periodEnd": "2026-12-23",
         "model": "NOAA GFS global",
         "resolution": "about 0.11° to 0.25°",
         "sampleCount": 21,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 48.8,
-          "meanMm": 57.6,
-          "minMm": 21.8,
-          "maxMm": 109.1,
+          "medianMm": 58.9,
+          "meanMm": 59.3,
+          "minMm": 31.1,
+          "maxMm": 96.1,
           "drySharePct": 0,
-          "heavySharePct": 48,
-          "veryHeavySharePct": 5,
-          "wettestZone": "southern-western"
+          "heavySharePct": 71,
+          "veryHeavySharePct": 0,
+          "wettestZone": "western"
         },
         "temperature": {
-          "meanDailyMaxC": 24,
+          "meanDailyMaxC": 23.3,
           "hotSharePct": 0,
-          "hottestZone": "eastern"
+          "hottestZone": "northern-eastern"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
       },
@@ -266,7 +266,7 @@
         "sampleCount": 11,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianAnomalyMm": 18.7,
+          "medianAnomalyMm": 18.3,
           "wetterSharePct": 73,
           "drierSharePct": 0,
           "wettestZone": "northern"
@@ -312,24 +312,24 @@
         "url": "https://droughtwatch.icpac.net/report-v2/"
       },
       "spatial7d": {
-        "periodStart": "2026-12-16",
-        "periodEnd": "2026-12-22",
+        "periodStart": "2026-12-17",
+        "periodEnd": "2026-12-23",
         "model": "NOAA GFS global",
         "resolution": "about 0.11° to 0.25°",
         "sampleCount": 21,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 77,
-          "meanMm": 76.3,
-          "minMm": 35,
-          "maxMm": 111.9,
+          "medianMm": 83.9,
+          "meanMm": 84.7,
+          "minMm": 36.5,
+          "maxMm": 127.5,
           "drySharePct": 0,
-          "heavySharePct": 90,
-          "veryHeavySharePct": 10,
+          "heavySharePct": 95,
+          "veryHeavySharePct": 19,
           "wettestZone": "western"
         },
         "temperature": {
-          "meanDailyMaxC": 24.5,
+          "meanDailyMaxC": 24.3,
           "hotSharePct": 0,
           "hottestZone": "southern-western"
         },
@@ -343,8 +343,8 @@
         "sampleCount": 11,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianAnomalyMm": 14.5,
-          "wetterSharePct": 73,
+          "medianAnomalyMm": 12.6,
+          "wetterSharePct": 64,
           "drierSharePct": 9,
           "wettestZone": "southern-western"
         },
@@ -389,24 +389,24 @@
         "url": "https://droughtwatch.icpac.net/report-v2/"
       },
       "spatial7d": {
-        "periodStart": "2026-12-16",
-        "periodEnd": "2026-12-22",
+        "periodStart": "2026-12-17",
+        "periodEnd": "2026-12-23",
         "model": "NOAA GFS global",
         "resolution": "about 0.11° to 0.25°",
         "sampleCount": 20,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 0,
-          "meanMm": 2.3,
+          "medianMm": 0.1,
+          "meanMm": 2.5,
           "minMm": 0,
-          "maxMm": 28.8,
+          "maxMm": 26.1,
           "drySharePct": 90,
           "heavySharePct": 0,
           "veryHeavySharePct": 0,
           "wettestZone": "northern"
         },
         "temperature": {
-          "meanDailyMaxC": 30.4,
+          "meanDailyMaxC": 30.6,
           "hotSharePct": 10,
           "hottestZone": "western"
         },
@@ -420,7 +420,7 @@
         "sampleCount": 10,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianAnomalyMm": 3.3,
+          "medianAnomalyMm": 3.8,
           "wetterSharePct": 30,
           "drierSharePct": 0,
           "wettestZone": "southern-western"
@@ -463,25 +463,25 @@
         "url": "https://www.sadc.int/latest-news/sadc-outlook-favours-drier-conditions-across-much-southern-africa-during-202627-rainy"
       },
       "spatial7d": {
-        "periodStart": "2026-12-16",
-        "periodEnd": "2026-12-22",
+        "periodStart": "2026-12-17",
+        "periodEnd": "2026-12-23",
         "model": "NOAA GFS global",
         "resolution": "about 0.11° to 0.25°",
         "sampleCount": 19,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianMm": 57.3,
-          "meanMm": 53.4,
-          "minMm": 7.7,
-          "maxMm": 121.8,
+          "medianMm": 48.3,
+          "meanMm": 49,
+          "minMm": 12.5,
+          "maxMm": 111.6,
           "drySharePct": 0,
-          "heavySharePct": 58,
-          "veryHeavySharePct": 11,
+          "heavySharePct": 47,
+          "veryHeavySharePct": 5,
           "wettestZone": "northern-eastern"
         },
         "temperature": {
-          "meanDailyMaxC": 29.5,
-          "hotSharePct": 5,
+          "meanDailyMaxC": 29.3,
+          "hotSharePct": 11,
           "hottestZone": "southern-eastern"
         },
         "method": "GFS forecast sampled at land-grid points inside a real country polygon (cached country polygons); statistics describe sampled area, not population."
@@ -494,10 +494,10 @@
         "sampleCount": 10,
         "boundaryMode": "cached country polygons",
         "rainfall": {
-          "medianAnomalyMm": -7.9,
+          "medianAnomalyMm": -3.2,
           "wetterSharePct": 20,
-          "drierSharePct": 50,
-          "wettestZone": "western"
+          "drierSharePct": 40,
+          "wettestZone": "eastern"
         },
         "temperature": {
           "medianAnomalyC": 1.5,
