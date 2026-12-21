@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T10:52:05.776Z",
+  "generatedAt": "2026-12-21T13:02:40.750Z",
   "previous": {
-    "generatedAt": "2026-12-19T10:48:34.776Z",
+    "generatedAt": "2026-12-20T10:52:05.776Z",
     "global": {
       "enso": {
         "latest": {
@@ -504,60 +504,66 @@
       "metric": "ENSO",
       "text": "Niño 3.4 rose 26.64°C to 29.53°C.",
       "severity": "medium"
+    },
+    {
+      "scope": "Ethiopia",
+      "metric": "Disaster alert",
+      "text": "New GDACS alert: Forest fires in Ethiopia, South Sudan.",
+      "severity": "high"
     }
   ],
   "sources": {
     "World Bank": {
       "status": "ok",
-      "updatedAt": "2026-12-20T10:52:06.503Z"
+      "updatedAt": "2026-12-21T13:10:05.635Z"
     },
     "UNHCR": {
       "status": "ok",
-      "updatedAt": "2026-12-20T10:52:07.535Z"
+      "updatedAt": "2026-12-21T13:10:07.173Z"
     },
     "NOAA Niño 3.4": {
       "status": "ok",
-      "updatedAt": "2026-12-20T10:52:34.762Z",
+      "updatedAt": "2026-12-21T13:10:45.194Z",
       "note": "Monthly Niño 3.4 sea-surface-temperature anomaly (not absolute SST)"
     },
     "GDACS": {
       "status": "ok",
-      "updatedAt": "2026-12-20T10:53:17.046Z",
+      "updatedAt": "2026-12-21T13:11:20.074Z",
       "note": "Current disaster alerts matched using GDACS country/ISO fields"
     },
     "HDX HAPI · INFORM": {
       "status": "ok",
-      "updatedAt": "2026-12-20T10:52:12.346Z"
+      "updatedAt": "2026-12-21T13:10:11.618Z"
     },
     "HDX HAPI · CHIRPS": {
       "status": "ok",
-      "updatedAt": "2026-12-20T10:52:12.865Z"
+      "updatedAt": "2026-12-21T13:10:14.013Z"
     },
     "HDX HAPI · IPC": {
       "status": "ok",
-      "updatedAt": "2026-12-20T10:52:17.047Z"
+      "updatedAt": "2026-12-21T13:10:19.271Z"
     },
     "HDX HAPI · IDPs": {
       "status": "ok",
-      "updatedAt": "2026-12-20T10:52:21.429Z"
+      "updatedAt": "2026-12-21T13:10:22.926Z"
     },
     "HDX HAPI · ACLED aggregate": {
       "status": "ok",
-      "updatedAt": "2026-12-20T10:52:32.611Z"
+      "updatedAt": "2026-12-21T13:10:42.154Z"
     },
     "HDX HAPI · OCHA FTS": {
       "status": "ok",
-      "updatedAt": "2026-12-20T10:52:34.443Z"
+      "updatedAt": "2026-12-21T13:10:44.842Z"
     },
     "HDX HAPI · subnational": {
       "status": "stale",
       "updatedAt": "2026-09-05T16:58:58.389Z",
-      "lastAttempt": "2026-12-20T10:52:34.480Z",
+      "lastAttempt": "2026-12-21T13:10:44.918Z",
       "error": "404 Not Found"
     },
     "WFP CHIRPS via HDX": {
       "status": "ok",
-      "updatedAt": "2026-12-20T10:53:12.883Z",
+      "updatedAt": "2026-12-21T13:11:19.003Z",
       "note": "WFP pre-computed CHIRPS 1-month rainfall anomaly (r1q) downloaded directly from HDX.",
       "datasetUrl": "https://data.humdata.org/dataset/zmb-rainfall-subnational"
     }
@@ -632,7 +638,7 @@
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Arid and Semi-Arid Lands (ASALs)",
+            "name": "Refugees",
             "phase3Plus": 6644772
           },
           {
@@ -1150,7 +1156,20 @@
         "refugees": 1014654,
         "asylumSeekers": 110877
       },
-      "gdacs": [],
+      "gdacs": [
+        {
+          "type": "WF",
+          "eventId": 1034674,
+          "episodeId": 1,
+          "name": "Forest fires in Ethiopia, South Sudan",
+          "alertLevel": "Green",
+          "date": "2026-12-09T00:00:00",
+          "toDate": "2026-12-20T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034674&episodeid=1&eventtype=WF",
+          "country": "Ethiopia, South Sudan",
+          "iso3": "ETH"
+        }
+      ],
       "inform": {
         "overallRisk": 7.1,
         "riskClass": 5,
