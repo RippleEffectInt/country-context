@@ -1,7 +1,7 @@
 window.PUBLIC_COUNTRY_DATA = {
-  "generatedAt": "2026-12-23T12:21:38.895Z",
+  "generatedAt": "2026-12-24T12:30:48.152Z",
   "previous": {
-    "generatedAt": "2026-12-22T12:44:18.880Z",
+    "generatedAt": "2026-12-23T12:21:38.895Z",
     "global": {
       "enso": {
         "latest": {
@@ -253,20 +253,7 @@ window.PUBLIC_COUNTRY_DATA = {
           "refugees": 630939,
           "asylumSeekers": 226106
         },
-        "gdacs": [
-          {
-            "type": "DR",
-            "eventId": 1027450,
-            "episodeId": 17,
-            "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
-            "alertLevel": "Orange",
-            "date": "2026-05-21T00:00:00",
-            "toDate": "2026-12-22T08:38:01",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=17&eventtype=DR",
-            "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
-            "iso3": "BDI"
-          }
-        ]
+        "gdacs": []
       },
       "UGA": {
         "rainfall": {
@@ -316,20 +303,7 @@ window.PUBLIC_COUNTRY_DATA = {
           "refugees": 1957555,
           "asylumSeekers": 74121
         },
-        "gdacs": [
-          {
-            "type": "DR",
-            "eventId": 1027450,
-            "episodeId": 17,
-            "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
-            "alertLevel": "Orange",
-            "date": "2026-05-21T00:00:00",
-            "toDate": "2026-12-22T08:38:01",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=17&eventtype=DR",
-            "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
-            "iso3": "BDI"
-          }
-        ]
+        "gdacs": []
       },
       "RWA": {
         "rainfall": {
@@ -420,20 +394,7 @@ window.PUBLIC_COUNTRY_DATA = {
           "refugees": 157929,
           "asylumSeekers": 1458
         },
-        "gdacs": [
-          {
-            "type": "DR",
-            "eventId": 1027450,
-            "episodeId": 17,
-            "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
-            "alertLevel": "Orange",
-            "date": "2026-05-21T00:00:00",
-            "toDate": "2026-12-22T08:38:01",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=17&eventtype=DR",
-            "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
-            "iso3": "BDI"
-          }
-        ]
+        "gdacs": []
       },
       "ETH": {
         "rainfall": {
@@ -483,32 +444,7 @@ window.PUBLIC_COUNTRY_DATA = {
           "refugees": 1014654,
           "asylumSeekers": 110877
         },
-        "gdacs": [
-          {
-            "type": "WF",
-            "eventId": 1034575,
-            "episodeId": 9,
-            "name": "Forest fires in Ethiopia",
-            "alertLevel": "Green",
-            "date": "2026-12-13T00:00:00",
-            "toDate": "2026-12-21T00:00:00",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034575&episodeid=9&eventtype=WF",
-            "country": "Ethiopia",
-            "iso3": "ETH"
-          },
-          {
-            "type": "DR",
-            "eventId": 1027450,
-            "episodeId": 17,
-            "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
-            "alertLevel": "Orange",
-            "date": "2026-05-21T00:00:00",
-            "toDate": "2026-12-22T08:38:01",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=17&eventtype=DR",
-            "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
-            "iso3": "BDI"
-          }
-        ]
+        "gdacs": []
       },
       "ZMB": {
         "rainfall": {
@@ -568,62 +504,66 @@ window.PUBLIC_COUNTRY_DATA = {
       "metric": "ENSO",
       "text": "Niño 3.4 rose 26.64°C to 29.53°C.",
       "severity": "medium"
+    },
+    {
+      "scope": "Ethiopia",
+      "metric": "Disaster alert",
+      "text": "New GDACS alert: Forest fires in Ethiopia.",
+      "severity": "high"
     }
   ],
   "sources": {
     "World Bank": {
-      "status": "stale",
-      "updatedAt": "2026-12-22T12:44:19.468Z",
-      "lastAttempt": "2026-12-23T12:31:45.740Z",
-      "error": "502 Bad Gateway"
+      "status": "ok",
+      "updatedAt": "2026-12-24T12:33:37.870Z"
     },
     "UNHCR": {
       "status": "ok",
-      "updatedAt": "2026-12-23T12:31:46.933Z"
+      "updatedAt": "2026-12-24T12:33:39.040Z"
     },
     "NOAA Niño 3.4": {
       "status": "ok",
-      "updatedAt": "2026-12-23T12:32:24.141Z",
+      "updatedAt": "2026-12-24T12:34:16.189Z",
       "note": "Monthly Niño 3.4 sea-surface-temperature anomaly (not absolute SST)"
     },
     "GDACS": {
       "status": "ok",
-      "updatedAt": "2026-12-23T12:32:56.395Z",
+      "updatedAt": "2026-12-24T12:34:54.602Z",
       "note": "Current disaster alerts matched using GDACS country/ISO fields"
     },
     "HDX HAPI · INFORM": {
       "status": "ok",
-      "updatedAt": "2026-12-23T12:31:50.218Z"
+      "updatedAt": "2026-12-24T12:33:42.833Z"
     },
     "HDX HAPI · CHIRPS": {
       "status": "ok",
-      "updatedAt": "2026-12-23T12:31:51.307Z"
+      "updatedAt": "2026-12-24T12:33:44.413Z"
     },
     "HDX HAPI · IPC": {
       "status": "ok",
-      "updatedAt": "2026-12-23T12:31:55.268Z"
+      "updatedAt": "2026-12-24T12:33:48.729Z"
     },
     "HDX HAPI · IDPs": {
       "status": "ok",
-      "updatedAt": "2026-12-23T12:31:58.744Z"
+      "updatedAt": "2026-12-24T12:33:52.029Z"
     },
     "HDX HAPI · ACLED aggregate": {
       "status": "ok",
-      "updatedAt": "2026-12-23T12:32:21.522Z"
+      "updatedAt": "2026-12-24T12:34:14.153Z"
     },
     "HDX HAPI · OCHA FTS": {
       "status": "ok",
-      "updatedAt": "2026-12-23T12:32:23.914Z"
+      "updatedAt": "2026-12-24T12:34:15.902Z"
     },
     "HDX HAPI · subnational": {
       "status": "stale",
       "updatedAt": "2026-09-05T16:58:58.389Z",
-      "lastAttempt": "2026-12-23T12:32:23.985Z",
+      "lastAttempt": "2026-12-24T12:34:15.923Z",
       "error": "404 Not Found"
     },
     "WFP CHIRPS via HDX": {
       "status": "ok",
-      "updatedAt": "2026-12-23T12:32:55.448Z",
+      "updatedAt": "2026-12-24T12:34:53.759Z",
       "note": "WFP pre-computed CHIRPS 1-month rainfall anomaly (r1q) downloaded directly from HDX.",
       "datasetUrl": "https://data.humdata.org/dataset/zmb-rainfall-subnational"
     }
@@ -698,7 +638,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Dadaab",
+            "name": "Refugees",
             "phase3Plus": 6644772
           },
           {
@@ -1216,7 +1156,32 @@ window.PUBLIC_COUNTRY_DATA = {
         "refugees": 1014654,
         "asylumSeekers": 110877
       },
-      "gdacs": [],
+      "gdacs": [
+        {
+          "type": "WF",
+          "eventId": 1034727,
+          "episodeId": 1,
+          "name": "Forest fires in Ethiopia",
+          "alertLevel": "Green",
+          "date": "2026-12-17T00:00:00",
+          "toDate": "2026-12-23T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034727&episodeid=1&eventtype=WF",
+          "country": "Ethiopia",
+          "iso3": "ETH"
+        },
+        {
+          "type": "WF",
+          "eventId": 1034715,
+          "episodeId": 3,
+          "name": "Forest fires in Ethiopia, South Sudan",
+          "alertLevel": "Green",
+          "date": "2026-12-12T00:00:00",
+          "toDate": "2026-12-23T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034715&episodeid=3&eventtype=WF",
+          "country": "Ethiopia, South Sudan",
+          "iso3": "ETH"
+        }
+      ],
       "inform": {
         "overallRisk": 7.1,
         "riskClass": 5,
