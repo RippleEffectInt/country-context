@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedAt": "2026-09-05T19:40:00.000Z",
-  "generatedAt": "2026-12-28T14:33:04.920Z",
+  "generatedAt": "2026-12-29T13:36:56.370Z",
   "global": {
     "enso": [
       {
@@ -317,7 +317,7 @@
         },
         {
           "date": "2026-12",
-          "value": 443,
+          "value": 487,
           "source": "ACLED aggregate",
           "window": "latest 3 months"
         }
@@ -439,7 +439,7 @@
         },
         {
           "date": "2026-09",
-          "value": 105,
+          "value": 107,
           "source": "ACLED aggregate",
           "window": "previous 3 months"
         },
@@ -457,7 +457,7 @@
         },
         {
           "date": "2026-12",
-          "value": 114,
+          "value": 131,
           "source": "ACLED aggregate",
           "window": "latest 3 months"
         }
@@ -827,7 +827,7 @@
         },
         {
           "date": "2026-12",
-          "value": 194,
+          "value": 197,
           "source": "ACLED aggregate",
           "window": "latest 3 months"
         }
