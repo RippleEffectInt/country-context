@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-30T12:57:05.405Z",
+  "generatedAt": "2026-12-31T13:11:46.648Z",
   "sources": {
     "ICPAC weekly forecast": {
       "status": "ok",
       "period": "29 - 5 January 2027",
       "url": "https://www.icpac.net/weekly-forecast/",
-      "updatedAt": "2026-12-30T12:56:51.711Z"
+      "updatedAt": "2026-12-31T13:11:26.394Z"
     },
     "ICPAC seasonal forecast": {
       "status": "ok",
       "period": "Latest seasonal forecast",
       "url": "https://www.icpac.net/seasonal-forecast/",
-      "updatedAt": "2026-12-30T12:56:53.788Z"
+      "updatedAt": "2026-12-31T13:11:28.089Z"
     },
     "East Africa Drought Watch": {
       "status": "stale",
       "period": "11 August 2026",
       "url": "https://droughtwatch.icpac.net/report-v2/",
-      "updatedAt": "2026-12-30T12:56:54.132Z",
+      "updatedAt": "2026-12-31T13:11:28.681Z",
       "error": "Drought Watch page loaded but CDI percentages were not parseable"
     },
     "SADC / SARCOF-33": {
       "status": "ok",
       "period": "August 27, 2026",
       "url": "https://www.sadc.int/latest-news/sadc-outlook-favours-drier-conditions-across-much-southern-africa-during-202627-rainy",
-      "updatedAt": "2026-12-30T12:56:55.163Z",
+      "updatedAt": "2026-12-31T13:11:29.707Z",
       "error": "fetch failed"
     },
     "NOAA GFS spatial forecast": {
       "status": "stale",
       "url": "https://open-meteo.com/en/docs/gfs-api",
       "period": "2026-12-19 to 2026-12-25",
-      "updatedAt": "2026-12-30T12:57:05.405Z",
+      "updatedAt": "2026-12-31T13:11:46.648Z",
       "error": "Updated 0/6 countries"
     },
     "ECMWF EC46 subseasonal outlook": {
       "status": "stale",
       "url": "https://open-meteo.com/en/docs/seasonal-forecast-api",
       "period": "2026-12-28 to 2027-01-17",
-      "updatedAt": "2026-12-30T12:57:05.405Z",
+      "updatedAt": "2026-12-31T13:11:46.648Z",
       "error": "Updated 0/6 countries"
     },
     "Country boundary geometry": {
       "status": "ok",
       "url": "https://geoportal.icpac.net/layers/data0:geonode:afr_g2014_2013_0",
       "period": "current",
-      "updatedAt": "2026-12-30T12:57:05.404Z"
+      "updatedAt": "2026-12-31T13:11:46.648Z"
     }
   },
   "countries": {

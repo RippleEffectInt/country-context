@@ -1,7 +1,7 @@
 window.PUBLIC_COUNTRY_DATA = {
-  "generatedAt": "2026-12-30T12:52:55.891Z",
+  "generatedAt": "2026-12-31T13:10:01.407Z",
   "previous": {
-    "generatedAt": "2026-12-29T13:35:09.099Z",
+    "generatedAt": "2026-12-30T12:52:55.891Z",
     "global": {
       "enso": {
         "latest": {
@@ -253,7 +253,20 @@ window.PUBLIC_COUNTRY_DATA = {
           "refugees": 630939,
           "asylumSeekers": 226106
         },
-        "gdacs": []
+        "gdacs": [
+          {
+            "type": "DR",
+            "eventId": 1027450,
+            "episodeId": 18,
+            "name": "Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+            "alertLevel": "Orange",
+            "date": "2026-05-21T00:00:00",
+            "toDate": "2026-12-28T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR",
+            "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+            "iso3": "COD"
+          }
+        ]
       },
       "UGA": {
         "rainfall": {
@@ -303,7 +316,20 @@ window.PUBLIC_COUNTRY_DATA = {
           "refugees": 1957555,
           "asylumSeekers": 74121
         },
-        "gdacs": []
+        "gdacs": [
+          {
+            "type": "DR",
+            "eventId": 1027450,
+            "episodeId": 18,
+            "name": "Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+            "alertLevel": "Orange",
+            "date": "2026-05-21T00:00:00",
+            "toDate": "2026-12-28T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR",
+            "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+            "iso3": "COD"
+          }
+        ]
       },
       "RWA": {
         "rainfall": {
@@ -344,7 +370,20 @@ window.PUBLIC_COUNTRY_DATA = {
           "refugees": 117457,
           "asylumSeekers": 15745
         },
-        "gdacs": []
+        "gdacs": [
+          {
+            "type": "DR",
+            "eventId": 1027450,
+            "episodeId": 18,
+            "name": "Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+            "alertLevel": "Orange",
+            "date": "2026-05-21T00:00:00",
+            "toDate": "2026-12-28T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR",
+            "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+            "iso3": "COD"
+          }
+        ]
       },
       "BDI": {
         "rainfall": {
@@ -447,15 +486,39 @@ window.PUBLIC_COUNTRY_DATA = {
         "gdacs": [
           {
             "type": "WF",
+            "eventId": 1034790,
+            "episodeId": 1,
+            "name": "Forest fires in Ethiopia",
+            "alertLevel": "Green",
+            "date": "2026-12-25T00:00:00",
+            "toDate": "2026-12-29T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034790&episodeid=1&eventtype=WF",
+            "country": "Ethiopia",
+            "iso3": "ETH"
+          },
+          {
+            "type": "WF",
             "eventId": 1034773,
-            "episodeId": 2,
+            "episodeId": 4,
             "name": "Forest fires in Ethiopia, South Sudan",
             "alertLevel": "Green",
             "date": "2026-12-25T00:00:00",
-            "toDate": "2026-12-28T00:00:00",
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=2&eventtype=WF",
+            "toDate": "2026-12-29T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=4&eventtype=WF",
             "country": "Ethiopia, South Sudan",
             "iso3": "ETH"
+          },
+          {
+            "type": "DR",
+            "eventId": 1027450,
+            "episodeId": 18,
+            "name": "Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+            "alertLevel": "Orange",
+            "date": "2026-05-21T00:00:00",
+            "toDate": "2026-12-28T00:00:00",
+            "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR",
+            "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+            "iso3": "COD"
           }
         ]
       },
@@ -517,84 +580,60 @@ window.PUBLIC_COUNTRY_DATA = {
       "metric": "ENSO",
       "text": "Niño 3.4 rose 26.64°C to 29.53°C.",
       "severity": "medium"
-    },
-    {
-      "scope": "Kenya",
-      "metric": "Disaster alert",
-      "text": "New GDACS alert: Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda.",
-      "severity": "high"
-    },
-    {
-      "scope": "Uganda",
-      "metric": "Disaster alert",
-      "text": "New GDACS alert: Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda.",
-      "severity": "high"
-    },
-    {
-      "scope": "Rwanda",
-      "metric": "Disaster alert",
-      "text": "New GDACS alert: Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda.",
-      "severity": "high"
-    },
-    {
-      "scope": "Ethiopia",
-      "metric": "Disaster alert",
-      "text": "New GDACS alert: Forest fires in Ethiopia.",
-      "severity": "high"
     }
   ],
   "sources": {
     "World Bank": {
       "status": "ok",
-      "updatedAt": "2026-12-30T12:54:04.464Z"
+      "updatedAt": "2026-12-31T13:10:03.095Z"
     },
     "UNHCR": {
       "status": "ok",
-      "updatedAt": "2026-12-30T12:54:05.709Z"
+      "updatedAt": "2026-12-31T13:10:04.153Z"
     },
     "NOAA Niño 3.4": {
       "status": "ok",
-      "updatedAt": "2026-12-30T12:56:09.713Z",
+      "updatedAt": "2026-12-31T13:10:50.906Z",
       "note": "Monthly Niño 3.4 sea-surface-temperature anomaly (not absolute SST)"
     },
     "GDACS": {
       "status": "ok",
-      "updatedAt": "2026-12-30T12:56:51.305Z",
+      "updatedAt": "2026-12-31T13:11:26.041Z",
       "note": "Current disaster alerts matched using GDACS country/ISO fields"
     },
     "HDX HAPI · INFORM": {
       "status": "ok",
-      "updatedAt": "2026-12-30T12:54:30.420Z"
+      "updatedAt": "2026-12-31T13:10:07.001Z"
     },
     "HDX HAPI · CHIRPS": {
       "status": "ok",
-      "updatedAt": "2026-12-30T12:54:42.798Z"
+      "updatedAt": "2026-12-31T13:10:07.991Z"
     },
     "HDX HAPI · IPC": {
       "status": "ok",
-      "updatedAt": "2026-12-30T12:54:46.862Z"
+      "updatedAt": "2026-12-31T13:10:12.568Z"
     },
     "HDX HAPI · IDPs": {
       "status": "ok",
-      "updatedAt": "2026-12-30T12:55:00.679Z"
+      "updatedAt": "2026-12-31T13:10:16.452Z"
     },
     "HDX HAPI · ACLED aggregate": {
       "status": "ok",
-      "updatedAt": "2026-12-30T12:55:34.134Z"
+      "updatedAt": "2026-12-31T13:10:48.806Z"
     },
     "HDX HAPI · OCHA FTS": {
       "status": "ok",
-      "updatedAt": "2026-12-30T12:56:09.378Z"
+      "updatedAt": "2026-12-31T13:10:50.608Z"
     },
     "HDX HAPI · subnational": {
       "status": "stale",
       "updatedAt": "2026-09-05T16:58:58.389Z",
-      "lastAttempt": "2026-12-30T12:56:09.389Z",
+      "lastAttempt": "2026-12-31T13:10:50.623Z",
       "error": "404 Not Found"
     },
     "WFP CHIRPS via HDX": {
       "status": "ok",
-      "updatedAt": "2026-12-30T12:56:50.740Z",
+      "updatedAt": "2026-12-31T13:11:25.462Z",
       "note": "WFP pre-computed CHIRPS 1-month rainfall anomaly (r1q) downloaded directly from HDX.",
       "datasetUrl": "https://data.humdata.org/dataset/zmb-rainfall-subnational"
     }
@@ -631,7 +670,7 @@ window.PUBLIC_COUNTRY_DATA = {
           "name": "Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
           "alertLevel": "Orange",
           "date": "2026-05-21T00:00:00",
-          "toDate": "2026-12-28T00:00:00",
+          "toDate": "2026-12-29T00:00:00",
           "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR",
           "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
           "iso3": "COD"
@@ -647,7 +686,7 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2025-12-31T23:59:59.999999"
       },
       "rainfall": {
-        "anomalyPct": 97.28299652280569,
+        "anomalyPct": 89.25118248910934,
         "referencePeriodStart": null,
         "referencePeriodEnd": "2026-12-01",
         "aggregationPeriod": "one_month",
@@ -682,7 +721,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Arid and Semi-Arid Lands (ASALs)",
+            "name": "Refugees",
             "phase3Plus": 6644772
           },
           {
@@ -786,42 +825,42 @@ window.PUBLIC_COUNTRY_DATA = {
           {
             "name": null,
             "code": "KE037",
-            "anomalyPct": 74.65735
+            "anomalyPct": 61.214203
           },
           {
             "name": null,
             "code": "KE047",
-            "anomalyPct": 86.10281
-          },
-          {
-            "name": null,
-            "code": "KE008",
-            "anomalyPct": 89.56757
+            "anomalyPct": 72.71785
           },
           {
             "name": null,
             "code": "KE019",
-            "anomalyPct": 89.98159
+            "anomalyPct": 80.2574
           },
           {
             "name": null,
-            "code": "KE023",
-            "anomalyPct": 95.104675
+            "code": "KE008",
+            "anomalyPct": 80.49342
           },
           {
             "name": null,
             "code": "KE043",
-            "anomalyPct": 95.94188
-          },
-          {
-            "name": null,
-            "code": "KE010",
-            "anomalyPct": 102.07057
+            "anomalyPct": 81.52119
           },
           {
             "name": null,
             "code": "KE004",
-            "anomalyPct": 108.58594499999998
+            "anomalyPct": 87.33573
+          },
+          {
+            "name": null,
+            "code": "KE023",
+            "anomalyPct": 91.10305
+          },
+          {
+            "name": null,
+            "code": "KE010",
+            "anomalyPct": 98.48427
           }
         ]
       }
@@ -857,7 +896,7 @@ window.PUBLIC_COUNTRY_DATA = {
           "name": "Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
           "alertLevel": "Orange",
           "date": "2026-05-21T00:00:00",
-          "toDate": "2026-12-28T00:00:00",
+          "toDate": "2026-12-29T00:00:00",
           "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR",
           "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
           "iso3": "COD"
@@ -873,7 +912,7 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2025-12-31T23:59:59.999999"
       },
       "rainfall": {
-        "anomalyPct": 73.25748903100312,
+        "anomalyPct": 70.76283594753318,
         "referencePeriodStart": null,
         "referencePeriodEnd": "2026-12-01",
         "aggregationPeriod": "one_month",
@@ -910,23 +949,23 @@ window.PUBLIC_COUNTRY_DATA = {
         "rainfall": [
           {
             "name": null,
-            "code": "UG3",
-            "anomalyPct": 64.75558162158222
-          },
-          {
-            "name": null,
             "code": "UG2",
-            "anomalyPct": 65.96439748484848
+            "anomalyPct": 57.11618116666666
           },
           {
             "name": null,
             "code": "UG1",
-            "anomalyPct": 71.02670348669201
+            "anomalyPct": 62.95769699087454
+          },
+          {
+            "name": null,
+            "code": "UG3",
+            "anomalyPct": 67.40878330149472
           },
           {
             "name": null,
             "code": "UG4",
-            "anomalyPct": 93.41063511499097
+            "anomalyPct": 90.61480004695966
           }
         ]
       }
@@ -962,7 +1001,7 @@ window.PUBLIC_COUNTRY_DATA = {
           "name": "Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
           "alertLevel": "Orange",
           "date": "2026-05-21T00:00:00",
-          "toDate": "2026-12-28T00:00:00",
+          "toDate": "2026-12-29T00:00:00",
           "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR",
           "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
           "iso3": "COD"
@@ -978,7 +1017,7 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2025-12-31T23:59:59.999999"
       },
       "rainfall": {
-        "anomalyPct": 131.58359247461928,
+        "anomalyPct": 131.3633507170051,
         "referencePeriodStart": null,
         "referencePeriodEnd": "2026-12-01",
         "aggregationPeriod": "one_month",
@@ -1007,27 +1046,27 @@ window.PUBLIC_COUNTRY_DATA = {
           {
             "name": null,
             "code": "RW3",
-            "anomalyPct": 122.43455
+            "anomalyPct": 123.615265
           },
           {
             "name": null,
             "code": "RW4",
-            "anomalyPct": 128.80922
+            "anomalyPct": 129.1368
           },
           {
             "name": null,
             "code": "RW5",
-            "anomalyPct": 130.33118
+            "anomalyPct": 129.209
           },
           {
             "name": null,
             "code": "RW1",
-            "anomalyPct": 132.5878
+            "anomalyPct": 133.52283
           },
           {
             "name": null,
             "code": "RW2",
-            "anomalyPct": 141.991
+            "anomalyPct": 141.6366
           }
         ]
       }
@@ -1066,7 +1105,7 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2025-12-31T23:59:59.999999"
       },
       "rainfall": {
-        "anomalyPct": 138.54279097014924,
+        "anomalyPct": 135.83294170398008,
         "referencePeriodStart": null,
         "referencePeriodEnd": "2026-12-01",
         "aggregationPeriod": "one_month",
@@ -1101,7 +1140,7 @@ window.PUBLIC_COUNTRY_DATA = {
       "subnational": {
         "foodSecurity": [
           {
-            "name": "Plateaux humides",
+            "name": "Plateaux secs de l'est",
             "phase3Plus": 3224076
           },
           {
@@ -1112,93 +1151,93 @@ window.PUBLIC_COUNTRY_DATA = {
         "rainfall": [
           {
             "name": null,
-            "code": "BDI010",
-            "anomalyPct": 126.95838
-          },
-          {
-            "name": null,
-            "code": "BDI018",
-            "anomalyPct": 127.33114000000002
-          },
-          {
-            "name": null,
             "code": "BDI005",
-            "anomalyPct": 128.2645
+            "anomalyPct": 125.4532
           },
           {
             "name": null,
             "code": "BDI006",
-            "anomalyPct": 130.22661
+            "anomalyPct": 126.12674
           },
           {
             "name": null,
-            "code": "BDI003",
-            "anomalyPct": 131.06377
+            "code": "BDI018",
+            "anomalyPct": 127.97748
           },
           {
             "name": null,
-            "code": "BDI016",
-            "anomalyPct": 132.66637
+            "code": "BDI010",
+            "anomalyPct": 128.49342
           },
           {
             "name": null,
             "code": "BDI015",
-            "anomalyPct": 133.41321
+            "anomalyPct": 129.7477
           },
           {
             "name": null,
-            "code": "BDI007",
-            "anomalyPct": 135.3668
+            "code": "BDI016",
+            "anomalyPct": 129.81442
           },
           {
             "name": null,
             "code": "BDI011",
-            "anomalyPct": 135.65384
+            "anomalyPct": 131.2966
+          },
+          {
+            "name": null,
+            "code": "BDI007",
+            "anomalyPct": 131.3332
+          },
+          {
+            "name": null,
+            "code": "BDI003",
+            "anomalyPct": 131.37569
           },
           {
             "name": null,
             "code": "BDI013",
-            "anomalyPct": 139.1142
-          },
-          {
-            "name": null,
-            "code": "BDI002",
-            "anomalyPct": 141.23718
+            "anomalyPct": 136.56248
           },
           {
             "name": null,
             "code": "BDI001",
-            "anomalyPct": 145.32063
+            "anomalyPct": 138.335
           },
           {
             "name": null,
-            "code": "BDI004",
-            "anomalyPct": 145.77603
-          },
-          {
-            "name": null,
-            "code": "BDI012",
-            "anomalyPct": 146.95879
+            "code": "BDI002",
+            "anomalyPct": 138.82132
           },
           {
             "name": null,
             "code": "BDI017",
-            "anomalyPct": 150
+            "anomalyPct": 141.88818
+          },
+          {
+            "name": null,
+            "code": "BDI004",
+            "anomalyPct": 142.56116
+          },
+          {
+            "name": null,
+            "code": "BDI012",
+            "anomalyPct": 144.85919
           },
           {
             "name": null,
             "code": "BDI008",
-            "anomalyPct": 151.3868
-          },
-          {
-            "name": null,
-            "code": "BDI009",
-            "anomalyPct": 154.00269
+            "anomalyPct": 146.00858
           },
           {
             "name": null,
             "code": "BDI014",
-            "anomalyPct": 155.87418
+            "anomalyPct": 151.36253
+          },
+          {
+            "name": null,
+            "code": "BDI009",
+            "anomalyPct": 152.69962
           }
         ]
       }
@@ -1229,6 +1268,18 @@ window.PUBLIC_COUNTRY_DATA = {
       "gdacs": [
         {
           "type": "WF",
+          "eventId": 1034773,
+          "episodeId": 6,
+          "name": "Forest fires in Ethiopia, South Sudan",
+          "alertLevel": "Green",
+          "date": "2026-12-25T00:00:00",
+          "toDate": "2026-12-30T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=6&eventtype=WF",
+          "country": "Ethiopia, South Sudan",
+          "iso3": "ETH"
+        },
+        {
+          "type": "WF",
           "eventId": 1034790,
           "episodeId": 1,
           "name": "Forest fires in Ethiopia",
@@ -1241,13 +1292,13 @@ window.PUBLIC_COUNTRY_DATA = {
         },
         {
           "type": "WF",
-          "eventId": 1034773,
+          "eventId": 1034802,
           "episodeId": 4,
           "name": "Forest fires in Ethiopia, South Sudan",
           "alertLevel": "Green",
-          "date": "2026-12-25T00:00:00",
-          "toDate": "2026-12-29T00:00:00",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=4&eventtype=WF",
+          "date": "2026-12-24T00:00:00",
+          "toDate": "2026-12-31T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034802&episodeid=4&eventtype=WF",
           "country": "Ethiopia, South Sudan",
           "iso3": "ETH"
         },
@@ -1258,7 +1309,7 @@ window.PUBLIC_COUNTRY_DATA = {
           "name": "Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
           "alertLevel": "Orange",
           "date": "2026-05-21T00:00:00",
-          "toDate": "2026-12-28T00:00:00",
+          "toDate": "2026-12-29T00:00:00",
           "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR",
           "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
           "iso3": "COD"
@@ -1274,7 +1325,7 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2025-12-31T23:59:59.999999"
       },
       "rainfall": {
-        "anomalyPct": 101.09947459310645,
+        "anomalyPct": 108.85500891840994,
         "referencePeriodStart": null,
         "referencePeriodEnd": "2026-12-01",
         "aggregationPeriod": "one_month",
@@ -1311,57 +1362,57 @@ window.PUBLIC_COUNTRY_DATA = {
           {
             "name": null,
             "code": "ET15",
-            "anomalyPct": 63.29955
+            "anomalyPct": 55.49094
           },
           {
             "name": null,
             "code": "ET13",
-            "anomalyPct": 70.5048
-          },
-          {
-            "name": null,
-            "code": "ET12",
-            "anomalyPct": 78.33357
-          },
-          {
-            "name": null,
-            "code": "ET06",
-            "anomalyPct": 89.36451
+            "anomalyPct": 65.498535
           },
           {
             "name": null,
             "code": "ET05",
-            "anomalyPct": 90.1321
-          },
-          {
-            "name": null,
-            "code": "ET04",
-            "anomalyPct": 95.69336
-          },
-          {
-            "name": null,
-            "code": "ET07",
-            "anomalyPct": 105.39434
+            "anomalyPct": 76.2635
           },
           {
             "name": null,
             "code": "ET14",
-            "anomalyPct": 105.98625999999999
+            "anomalyPct": 88.74246
           },
           {
             "name": null,
-            "code": "ET03",
-            "anomalyPct": 118.78896999999999
+            "code": "ET06",
+            "anomalyPct": 89.04304
+          },
+          {
+            "name": null,
+            "code": "ET12",
+            "anomalyPct": 89.63610999999999
+          },
+          {
+            "name": null,
+            "code": "ET04",
+            "anomalyPct": 101.18874000000001
+          },
+          {
+            "name": null,
+            "code": "ET07",
+            "anomalyPct": 109.91118
           },
           {
             "name": null,
             "code": "ET02",
-            "anomalyPct": 120.13464
+            "anomalyPct": 135.50177
+          },
+          {
+            "name": null,
+            "code": "ET03",
+            "anomalyPct": 158.94264
           },
           {
             "name": null,
             "code": "ET01",
-            "anomalyPct": 127.75938399999998
+            "anomalyPct": 184.84218
           }
         ],
         "foodSecurity": [
@@ -1431,7 +1482,7 @@ window.PUBLIC_COUNTRY_DATA = {
         "referencePeriodEnd": "2025-12-31T23:59:59.999999"
       },
       "rainfall": {
-        "anomalyPct": 101.72379769503749,
+        "anomalyPct": 102.16088635641078,
         "referencePeriodStart": null,
         "referencePeriodEnd": "2026-12-01",
         "aggregationPeriod": "one_month",
@@ -1467,53 +1518,53 @@ window.PUBLIC_COUNTRY_DATA = {
         "rainfall": [
           {
             "name": null,
-            "code": "ZM105",
-            "anomalyPct": 88.824715
-          },
-          {
-            "name": null,
-            "code": "ZM102",
-            "anomalyPct": 91.06218
-          },
-          {
-            "name": null,
-            "code": "ZM104",
-            "anomalyPct": 91.25581
-          },
-          {
-            "name": null,
-            "code": "ZM101",
-            "anomalyPct": 91.79644
-          },
-          {
-            "name": null,
             "code": "ZM108",
-            "anomalyPct": 94.53032
-          },
-          {
-            "name": null,
-            "code": "ZM103",
-            "anomalyPct": 99.06778
-          },
-          {
-            "name": null,
-            "code": "ZM107",
-            "anomalyPct": 105.0013
-          },
-          {
-            "name": null,
-            "code": "ZM109",
-            "anomalyPct": 108.61778
+            "anomalyPct": 79.82635
           },
           {
             "name": null,
             "code": "ZM110",
-            "anomalyPct": 110.5715
+            "anomalyPct": 89.36137
+          },
+          {
+            "name": null,
+            "code": "ZM102",
+            "anomalyPct": 92.22156
+          },
+          {
+            "name": null,
+            "code": "ZM101",
+            "anomalyPct": 95.778046
+          },
+          {
+            "name": null,
+            "code": "ZM105",
+            "anomalyPct": 96.414116
+          },
+          {
+            "name": null,
+            "code": "ZM104",
+            "anomalyPct": 100.54704
+          },
+          {
+            "name": null,
+            "code": "ZM107",
+            "anomalyPct": 108.47769
+          },
+          {
+            "name": null,
+            "code": "ZM109",
+            "anomalyPct": 112.46722
+          },
+          {
+            "name": null,
+            "code": "ZM103",
+            "anomalyPct": 127.46224000000001
           },
           {
             "name": null,
             "code": "ZM106",
-            "anomalyPct": 118.24654400000001
+            "anomalyPct": 139.76674
           }
         ],
         "foodSecurity": [
